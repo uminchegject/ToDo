@@ -1,3 +1,48 @@
+■年末年始
+・Private
+・MaterialX File Format Plugin 改修
+ -※Guidelines for Structuring USD Assets
+・Rapture City
+ -Volume Design
+ -Detail Design
+・Pompidou Pattern 検証
+ -City化
+
+
+■Private
+○液体廃棄
+・廃油処理箱(ヨドバシ)
+
+○洋服
+・Gicipi(Roppongi)
+・部屋着(しまむら)
+
+○Huawei 修理
+
+○年金確認
+
+○東京都ポイント
+
+○ダイエット
+・糖質制限
+・ランニング
+
+○衣類整理
+・クローゼット
+ -ユニフォーム
+
+
+■Public
+○ダーツ部
+・ダーツ部主催映画観賞会
+ -スターウォーズ
+
+
+■Study
+●英語
+・Oxford Picture Dictionary
+
+
 ■City
 ●Terrain 資料
 ※地形生成 + マスク設定
@@ -19,41 +64,3 @@
 ※多様化
 ・カンファレンス&講演会 調査
 ・Porfolio
-
-
-■Study
-●英語
-・Oxford Picture Dictionary
-
-
-■Public
-○ダーツ部
-・ダーツ部主催映画観賞会
- -スターウォーズ
-
-
-■Private
-○サバゲー準備
-・マーカー
-・マズル
-
-○液体廃棄
-・廃油処理箱(ヨドバシ)
-
-○洋服
-・部屋着(しまむら)
-・Gicipi(Roppongi)
-
-○Huawei 修理
-
-○年金確認
-
-○東京都ポイント
-
-○ダイエット
-・糖質制限
-・ランニング
-
-○衣類整理
-・クローゼット
- -ユニフォーム
