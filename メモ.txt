@@ -1,4 +1,14 @@
-﻿■準備
+﻿※Layer構造 Design
+○Pompidue Pattern Layer 用意
+
+○Layer 検証
+
+○City 検証
+・Night City
+・イノセンス
+
+
+■準備
 ○UV周り操作 Study
 ・Houdini
 ・Maya
