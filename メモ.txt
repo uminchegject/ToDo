@@ -3,8 +3,7 @@
 ・UVコピー修正
 ・報告
 　ーUVコピーについて (ログを用意)
-　　ー仕様の確認
-　ー仕様について確認(※完成形 確認)
+　ー仕様の確認(※完成形 確認)
 
 ○忘年会 準備
 ・カーテン全開
@@ -12,8 +11,12 @@
 ・プレゼント用意
 
 
-○GETTING STARTED WITH COPERNICUS | SDF SHAPES & PATTERNS
-・Copernicus Study
+○ArlDeco Pattern 検証
+※TilePattern ベース
+ -GETTING STARTED WITH COPERNICUS | SDF SHAPES & PATTERNS
+・Shape → Pattern プロシージャル実装
+ -Color
+
 
 
 ■準備
