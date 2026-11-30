@@ -1,43 +1,31 @@
-﻿■メモ
-○仕様確認
-・UVコピー修正
-・報告
-　ーUVコピーについて (ログを用意)
-　ー仕様の確認(※完成形 確認)
+﻿■準備
+○UV周り操作 Study
+・Houdini
+・Maya
 
-○忘年会 準備
-・カーテン全開
-・クイズ用意
-・プレゼント用意
-
-
-○ArlDeco Pattern 検証
-※TilePattern ベース
- -GETTING STARTED WITH COPERNICUS | SDF SHAPES & PATTERNS
-・Shape → Pattern プロシージャル実装
- -Color
-
-
-
-■準備
-○MaterialX Study
-・Study 項目整理
-・DevelopmentGuide
+○Solaris Study
+※USD Study
+・USD ASSET BUILDING WITH SOLARIS
+　ー本棚
+・INTRO TO COPERNICUS CONCEPTS
 
 ○USD Assets Working Group
 ※USD構造 Study
-・Study 項目整理
+・Guidelines for Structuring USD Assets
 ・Sample Data
 
-○USD ASSET BUILDING WITH SOLARIS BookShelf 調査準備
+○MaterialX Study
+・日本語ドキュメント
 
 
 
 ■Public
-○整理
-・仕様
- -マニュアル
-・処理
+○クライアント
+・UVコピー機能修正
+ -複数対応
+ -フィードバック対応
+・仕様整理
+ -UVコピー機能 → レイアウト処理
 
 ○忘年会 準備
 ・カーテン全開
@@ -50,7 +38,7 @@
 ・名前 漢字クイズ
 
 ●プレゼント
-※袋
+・※物産展
 ・トイザらス
 ・蔦屋書店
 ・Itoya
@@ -67,8 +55,14 @@
  -File Format Plugin 実装準備
 
 
+○UV周り操作 Study
+・Houdini
+・Maya
+
+
 ○OpenUSD事例 Study
 •[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
+ -テクスチャを張る場合 まで
 •[CEDEC2017] ピクサーUSD 入門新たなコンテンツパイプラインを構築する
 ・CEDIL(https://cedil.cesa.or.jp/cedil_sessions/search?q=usd)
 
@@ -78,13 +72,14 @@
 ○Solaris Study
 ※USD Study
 ・USD ASSET BUILDING WITH SOLARIS
+　ー本棚
 ・INTRO TO COPERNICUS CONCEPTS
 
 
-○usd-wg repository Study
-・Overview (https://github.com/usd-wg/assets/tree/main)
-
-△Guidelines for Structuring USD Assets Study
+○USD Assets Working Group
+※USD構造 Study
+・Guidelines for Structuring USD Assets
+・Sample Data
 
 
 ○materialX Study
@@ -125,13 +120,15 @@
  -△岩
 
 
-○Copernicus Study
+○Reference 調査 & 検証
+※重要機能をリストアップ
 ・GETTING STARTED WITH COPERNICUS | SDF SHAPES & PATTERNS
+・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
 
-●ArlDeco Pattern 設計
+○ArlDeco Pattern 検証
 ※TilePattern ベース
-・Shape
-・Color
+・Shape → Pattern プロシージャル実装
+　ーColor
 
 
 △Building Generator
