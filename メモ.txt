@@ -9,11 +9,6 @@
 　ー本棚
 ・INTRO TO COPERNICUS CONCEPTS
 
-○USD Assets Working Group
-※USD構造 Study
-・Guidelines for Structuring USD Assets
-・Sample Data
-
 ○MaterialX Study
 ・日本語ドキュメント
 
@@ -83,7 +78,6 @@
 
 
 ○materialX Study
-・DevelopmentGuide (https://github.com/AcademySoftwareFoundation/MaterialX/tree/main/documents/DeveloperGuide)
 ・mtlx.usda構造 (https://chatgpt.com/s/t_6b0a337844588191b25953636f8cb012)
  -Looks.mtlx構造確認
 
