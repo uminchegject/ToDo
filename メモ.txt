@@ -1,4 +1,33 @@
-﻿■Public
+﻿■メモ
+○仕様確認
+※完成形 確認
+・左右対称ベースの仕様について
+
+○忘年会 準備
+・カーテン全開
+・クイズ用意
+・プレゼント用意
+
+
+○GETTING STARTED WITH COPERNICUS | SDF SHAPES & PATTERNS
+・Copernicus Study
+
+
+■準備
+○MaterialX Study
+・Study 項目整理
+・DevelopmentGuide
+
+○USD Assets Working Group
+※USD構造 Study
+・Study 項目整理
+・Sample Data
+
+○USD ASSET BUILDING WITH SOLARIS BookShelf 調査準備
+
+
+
+■Public
 ○整理
 ・仕様
  -マニュアル
@@ -7,19 +36,19 @@
 ○忘年会 準備
 ・カーテン全開
 ・クイズ用意
- -TA問題 (Coyoteブログネタ)
- -中村さん(写真)
- -漢字クイズ
 ・プレゼント用意
- -4000円
- -テーマ
+ 
+●クイズ
+・TA問題 (Coyoteブログネタ)
+・中村さん(写真)
+・名前 漢字クイズ
 
 ●プレゼント
 ※袋
 ・トイザらス
 ・蔦屋書店
-・食品系
 ・Itoya
+・食品系
 
 
 
@@ -43,6 +72,7 @@
 ○Solaris Study
 ※USD Study
 ・USD ASSET BUILDING WITH SOLARIS
+・INTRO TO COPERNICUS CONCEPTS
 
 
 ○usd-wg repository Study
