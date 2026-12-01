@@ -1,51 +1,28 @@
 ﻿※Houdini業務の調査(AI調査)時、既存のノードもチェックする
 
-○クライアント
-・UVコピー機能修正
- -複数対応
-・仕様整理
- -UVコピー機能 → レイアウト処理
-
-○忘年会 準備
-・カーテン全開
-・クイズ用意
-・プレゼント用意
-
-
-○USD Assets Working Group
-・Guidelines for Structuring USD Assets
-・Sample Data
-
-○mtlx.usda houdini.usda 比較
-
-○Reference トレース
-※重要機能をリストアップ
-・GETTING STARTED WITH COPERNICUS | SDF SHAPES & PATTERNS
-・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
-
-
-
 ■準備
-○[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
-・シェーダー
-
 ○USD ASSET BUILDING WITH SOLARIS
-・コメント確認
 ・全処理 確認
 
 ○USD Assets Working Group
-・Guidelines for Structuring USD Assets
 ・Sample Data
+　ーCompositionPuzzle
+
+○materialX Study
+・mtlx.usda houdini.usda 比較
+
+○Reference トレース
+・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
 
 
 
 ■Public
 ○クライアント
 ・UVコピー機能修正
- -複数対応
- -フィードバック対応
+　ーパラメーター対応
+　ーエラーログ対応
 ・仕様整理
- -UVコピー機能 → レイアウト処理
+　ーUVコピー機能 → レイアウト処理
 
 ○忘年会 準備
 ・カーテン全開
@@ -82,7 +59,7 @@
 
 ○OpenUSD事例 Study
 •[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
- -テクスチャを張る場合 まで
+ -シェーダー
 •[CEDEC2017] ピクサーUSD 入門新たなコンテンツパイプラインを構築する
 ・CEDIL(https://cedil.cesa.or.jp/cedil_sessions/search?q=usd)
 
@@ -103,20 +80,13 @@
 
 
 ○materialX Study
-・USD・MaterialXを使用したインテリアマップシェーダー
- -houdini → maya
 ・mtlx.usda構造 (https://chatgpt.com/s/t_6b0a337844588191b25953636f8cb012)
- -Looks.mtlx構造確認
+ -mtlx.usda houdini.usda 比較
 
 ○MaterialX FileFormat and Shader Plugin 調査
 ※最適な構造設計(Guidelines for Structuring USD Assets 化)
 ・usdaの最適化 (https://chatgpt.com/share/6b0a33e8-873c-83ee-8196-e64b2254702e)
 ・reader.cpp 修正
-
-
-○社内フォーマット調査
-・sample file format plugin 修正
-・検証
 
 
 △Codex Study
@@ -141,9 +111,7 @@
  -△岩
 
 
-○Reference 調査 & 検証
-※重要機能をリストアップ
-・GETTING STARTED WITH COPERNICUS | SDF SHAPES & PATTERNS
+○Reference トレース
 ・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
 
 ○ArlDeco Pattern 検証
