@@ -1,19 +1,5 @@
 ﻿※Houdini業務の調査(AI調査)時、既存のノードもチェックする
 
-■準備
-○USD ASSET BUILDING WITH SOLARIS
-・全処理 確認
-
-○USD Assets Working Group
-・Sample Data
-　ーCompositionPuzzle
-
-○materialX Study
-・mtlx.usda houdini.usda 比較
-
-○Reference トレース
-・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
-
 
 
 ■Public
@@ -47,9 +33,6 @@
 ※Guidelines for Structuring USD Assets 化
 ・File format Plugin
  ーusdMtlx(※最適な構造設計をする)
- ー社内フォーマット
-・Codex Study
- -File Format Plugin 実装準備
 
 
 ○UV周り操作 Study
@@ -75,13 +58,13 @@
 
 ○USD Assets Working Group
 ※USD構造 Study
-・Guidelines for Structuring USD Assets
 ・Sample Data
+ -※Guidelines for Structuring USD Assets
 
 
 ○materialX Study
 ・mtlx.usda構造 (https://chatgpt.com/s/t_6b0a337844588191b25953636f8cb012)
- -mtlx.usda houdini.usda 比較
+・mtlx.usda houdini.usda 比較(https://chatgpt.com/c/6b0e8141-1338-83e8-94ed-5758f42325f8)
 
 ○MaterialX FileFormat and Shader Plugin 調査
 ※最適な構造設計(Guidelines for Structuring USD Assets 化)
