@@ -37,6 +37,7 @@
 
 
 ■CityGenerator
+※Layer構造 Design
 ※City Projectは明確なモチーフを用意する
 ※Theme
  -※Detail

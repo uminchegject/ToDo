@@ -1,30 +1,4 @@
-﻿※Layer構造 Design
-○Pompidue Pattern Layer 用意
-
-○Layer 検証
-
-○City 検証
-・Night City
-・イノセンス
-
-
-■準備
-○UV周り操作 Study
-・Houdini
-・Maya
-
-○Solaris Study
-※USD Study
-・USD ASSET BUILDING WITH SOLARIS
-　ー本棚
-・INTRO TO COPERNICUS CONCEPTS
-
-○MaterialX Study
-・日本語ドキュメント
-
-
-
-■Public
+﻿■Public
 ○クライアント
 ・UVコピー機能修正
  -複数対応
@@ -60,7 +34,7 @@
  -File Format Plugin 実装準備
 
 
-○UV周り操作 Study
+○UV周り操作 Study (本)
 ・Houdini
 ・Maya
 
@@ -77,7 +51,7 @@
 ○Solaris Study
 ※USD Study
 ・USD ASSET BUILDING WITH SOLARIS
-　ー本棚
+　ー全処理 確認
 ・INTRO TO COPERNICUS CONCEPTS
 
 
@@ -88,6 +62,8 @@
 
 
 ○materialX Study
+・USD・MaterialXを使用したインテリアマップシェーダー
+ -houdini → maya
 ・mtlx.usda構造 (https://chatgpt.com/s/t_6b0a337844588191b25953636f8cb012)
  -Looks.mtlx構造確認
 
@@ -159,10 +135,12 @@
 
 
 ■Pompidue
-○多様化 検証
+○Pompidue Pattern Layer 多様化 (△Randomly)
 ・Size(Volume, Module)
 ・カラー
-・レイヤー (組み合わせ)
+
+○Layer 検証
+・複数組み合わせ
 
 ●UnitParam
 ・数
@@ -181,7 +159,8 @@
 
 ○街検証 (Metaborithum City)
 ・Core + Module + Pipe + Frame
-・カプセルタワー + ポンピドゥーセンター
+・Night City
+・イノセンス
 
 ●Metaborithum Pattern
 ・Core
