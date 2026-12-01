@@ -1,4 +1,45 @@
-﻿■Public
+﻿※Houdini業務の調査(AI調査)時、既存のノードもチェックする
+
+○クライアント
+・UVコピー機能修正
+ -複数対応
+・仕様整理
+ -UVコピー機能 → レイアウト処理
+
+○忘年会 準備
+・カーテン全開
+・クイズ用意
+・プレゼント用意
+
+
+○USD Assets Working Group
+・Guidelines for Structuring USD Assets
+・Sample Data
+
+○mtlx.usda houdini.usda 比較
+
+○Reference トレース
+※重要機能をリストアップ
+・GETTING STARTED WITH COPERNICUS | SDF SHAPES & PATTERNS
+・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
+
+
+
+■準備
+○[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
+・シェーダー
+
+○USD ASSET BUILDING WITH SOLARIS
+・コメント確認
+・全処理 確認
+
+○USD Assets Working Group
+・Guidelines for Structuring USD Assets
+・Sample Data
+
+
+
+■Public
 ○クライアント
 ・UVコピー機能修正
  -複数対応
@@ -34,9 +75,9 @@
  -File Format Plugin 実装準備
 
 
-○UV周り操作 Study (本)
-・Houdini
-・Maya
+○UV周り操作 Study
+・Maya スターターブック (BaseStudy)
+・△Houdini
 
 
 ○OpenUSD事例 Study
