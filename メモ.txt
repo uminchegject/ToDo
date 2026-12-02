@@ -1,4 +1,47 @@
-﻿■Public
+﻿※昼読書の目安は10分
+　ーお茶くみの際にスマホを持つ
+※昼作業準備 (Public + Private)
+
+
+○クライアント
+・UVコピー機能修正
+・デバッグ
+・マニュアル整理
+・△処理整理
+
+△忘年会 準備
+・カーテン全開
+・クイズ用意
+・プレゼント用意
+
+
+○Getting Started with Copernicus in Houdini | SDF Shapes & Patterns
+・トレース
+
+
+○Pompidue Pattern (Box) 多様化
+・Size(Volume, Module)
+・カラー
+
+○City 検証
+・Pattern 複数用意
+
+
+
+■準備
+○USD Public Study
+
+○For Each & Compile Block Study
+
+○Tops Study
+・USD ASSET BUILDING WITH SOLARIS
+
+○USD Assets Working Group Study
+・Sample Data
+
+
+
+■Public
 ○クライアント
 ・UVコピー機能修正
 　ーパラメーター対応
@@ -53,6 +96,7 @@
 
 
 ○USD構造 Study
+・※Public ドキュメント
 ・Guidelines for Structuring USD Assets
 ・Solaris
 ・materialX
@@ -91,7 +135,7 @@
 
 
 ○Reference トレース
-・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
+・Getting Started with Copernicus in Houdini | SDF Shapes & Patterns
 
 ○ArlDeco Pattern 検証
 ※TilePattern ベース
@@ -123,12 +167,18 @@
 
 
 ■Pompidue
-○Pompidue Pattern Layer 多様化 (△Randomly)
+○Pompidue Pattern (Box) 多様化
 ・Size(Volume, Module)
 ・カラー
 
-○Layer 検証
-・複数組み合わせ
+○City 検証
+・Pattern 複数用意
+
+△Pompidue Pattern (Pipe) 多様化 
+・Randomly
+　ーInocence
+・Size(Volume, Module)
+・カラー
 
 ●UnitParam
 ・数
@@ -144,17 +194,9 @@
 　ーColor
 　ーIn Out
 
-
-○街検証 (Metaborithum City)
-・Core + Module + Pipe + Frame
+●資料
 ・Night City
 ・イノセンス
-
-●Metaborithum Pattern
-・Core
-・Box
-　ーFrame
-　ーObject Layer
 
 
 ■Metaborithum City
