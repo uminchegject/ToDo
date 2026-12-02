@@ -3,6 +3,18 @@
 ※昼作業準備 (Public + Private)
 
 
+⚪︎Copernicus 準備
+・texture Detail 実装
+ -金
+・Surface To Copernicus
+・Shape 複数用意
+
+⚪︎多様化 検証
+・Pattern * 3
+・Volume(Surface) 分岐
+
+
+
 ■Public
 ○クライアント
 ・マニュアル整理 (仕様整理)
