@@ -2,52 +2,11 @@
 　ーお茶くみの際にスマホを持つ
 ※昼作業準備 (Public + Private)
 
-
-○クライアント
-・UVコピー機能修正
-・デバッグ
-・マニュアル整理
-・△処理整理
-
-△忘年会 準備
-・カーテン全開
-・クイズ用意
-・プレゼント用意
-
-
-○Getting Started with Copernicus in Houdini | SDF Shapes & Patterns
-・トレース
-
-
-○Pompidue Pattern (Box) 多様化
-・Size(Volume, Module)
-・カラー
-
-○City 検証
-・Pattern 複数用意
-
-
-
-■準備
-○USD Public Study
-
-○For Each & Compile Block Study
-
-○Tops Study
-・USD ASSET BUILDING WITH SOLARIS
-
-○USD Assets Working Group Study
-・Sample Data
-
-
-
 ■Public
 ○クライアント
-・UVコピー機能修正
-　ーパラメーター対応
-　ーエラーログ対応
-・仕様整理
-　ーUVコピー機能 → レイアウト処理
+・マニュアル整理 (仕様整理)
+・デバッグ
+・処理整理
 
 ○忘年会 準備
 ・カーテン全開
@@ -74,10 +33,24 @@
  ーusdMtlx(※最適な構造設計をする)
 
 
+○For Each & Compile Block Study
+
 ○UV周り操作 Study
 ・Maya スターターブック (BaseStudy)
 ・△Houdini
 
+
+●USD Study
+・※Public ドキュメント
+・Cedec 資料
+・Guidelines for Structuring USD Assets
+ -Sample USD
+・△Solaris
+ -USD ASSET BUILDING WITH SOLARIS
+・△materialX
+ -usdMtlx
+
+○Public ドキュメント
 
 ○OpenUSD事例 Study
 •[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
@@ -85,32 +58,21 @@
 •[CEDEC2017] ピクサーUSD 入門新たなコンテンツパイプラインを構築する
 ・CEDIL(https://cedil.cesa.or.jp/cedil_sessions/search?q=usd)
 
-△パイプライン Study (CEDEC)
+○Guidelines for Structuring USD Assets
+・Sample Data 整理
 
-
-○Solaris Study
-※USD Study
-・USD ASSET BUILDING WITH SOLARIS
-　ー全処理 確認
-・INTRO TO COPERNICUS CONCEPTS
-
-
-○USD構造 Study
-・※Public ドキュメント
-・Guidelines for Structuring USD Assets
-・Solaris
-・materialX
-
+△USD ASSET BUILDING WITH SOLARIS
 
 △materialX Study
 ・mtlx.usda構造 (https://chatgpt.com/s/t_6b0a337844588191b25953636f8cb012)
 ・mtlx.usda houdini.usda 比較(https://chatgpt.com/c/6b0e8141-1338-83e8-94ed-5758f42325f8)
+・MaterialX FileFormat and Shader Plugin 調査
+ -※最適な構造設計(Guidelines for Structuring USD Assets 化)
+ -usdaの最適化 (https://chatgpt.com/share/6b0a33e8-873c-83ee-8196-e64b2254702e)
+ -reader.cpp 修正
 
-△MaterialX FileFormat and Shader Plugin 調査
-※最適な構造設計(Guidelines for Structuring USD Assets 化)
-・usdaの最適化 (https://chatgpt.com/share/6b0a33e8-873c-83ee-8196-e64b2254702e)
-・reader.cpp 修正
 
+△パイプライン Study (CEDEC)
 
 △Codex Study
 ※コーディングAI 検証 
