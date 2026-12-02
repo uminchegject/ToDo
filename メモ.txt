@@ -1,18 +1,6 @@
 ﻿※昼読書の目安は10分
-　ーお茶くみの際にスマホを持つ
+ ーお茶くみの際にスマホを持つ
 ※昼作業準備 (Public + Private)
-
-
-⚪︎Copernicus 準備
-・texture Detail 実装
- -金
-・Surface To Copernicus
-・Shape 複数用意
-
-⚪︎多様化 検証
-・Pattern * 3
-・Volume(Surface) 分岐
-
 
 
 ■Public
@@ -20,7 +8,7 @@
 ・マニュアル整理 (仕様整理)
 ・デバッグ
 ・処理整理
-　ーログ
+ ーログ
 
 ○忘年会 準備
 ・カーテン全開
@@ -107,10 +95,17 @@
  -△岩
 
 
+○Copernicus 準備
+・texture Detail 実装
+ ー金
+ ー△MaterialX
+・Surface To Copernicus
+・Shape 複数用意
+
 ○ArlDeco Pattern 検証
-※TilePattern ベース
-・Shape → Pattern プロシージャル実装
-　ーColor
+・Shape
+・Detail
+・Pattern
 
 
 △Building Generator
@@ -135,18 +130,21 @@
 ・Marvel’s Spider-Man,  meet Houdini(https://www.youtube.com/watch?v=D0ERCi9mMZg)
 
 
+△USD化
+
 
 ■Pompidue
 ○Pompidue Pattern (Box) 多様化
-・Size(Volume, Module)
-・カラー
+・Pattern 複数用意(×3)
+ -Size(Volume, Module)
+ -カラー
+・Volume(Surface) 分岐
 
 ○City 検証
-・Pattern 複数用意
 
 △Pompidue Pattern (Pipe) 多様化 
 ・Randomly
-　ーInocence
+ ーInocence
 ・Size(Volume, Module)
 ・カラー
 
