@@ -42,12 +42,13 @@
 ・Cedec 資料
 ・Guidelines for Structuring USD Assets
  -Sample USD
-・△Solaris
+・Solaris
  -USD ASSET BUILDING WITH SOLARIS
-・△materialX
+・materialX
  -usdMtlx
 
 ○Public ドキュメント
+※調査項目 整理
 ・実務の課題
 
 ○OpenUSD事例 Study
@@ -57,7 +58,7 @@
 ・CEDIL(https://cedil.cesa.or.jp/cedil_sessions/search?q=usd)
 
 ○Guidelines for Structuring USD Assets
-・Sample Data 整理
+・Sample Data
 
 △USD ASSET BUILDING WITH SOLARIS
 ・本棚
