@@ -1,22 +1,12 @@
-﻿■準備
-○エラーアクション設計 (Public)
-・カラー
-・Remove
-
-○Surface To Copernicus Study
-
-
-
-■Public
+﻿■Public
 ○クライアント
-・※エラーアクション 設計
+・※エラーアクション (Remove)
 ・デバッグ
 ・処理整理
 
 
 ■Study
 ○For Each & Compile Block Study
-・5分 で HOUDINI 11 | FOREACH ループ
 ・【ゼロから始めるHoudini】 10 - 処理の効率を考えよう
 
 
@@ -36,8 +26,7 @@
  -usdMtlx
 
 ○Public ドキュメント
-※調査項目 整理
-・実務の課題
+・ベースドキュメント
 
 ○OpenUSD事例 Study
 •[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
@@ -84,15 +73,11 @@
  -△岩
 
 
-○Copernicus 準備
-・texture Detail 実装
- ー金
- ー△MaterialX
-・Shape 複数用意
+○Surface To Copernicus 調査＆検証
 
 ○ArlDeco Pattern 検証
 ・Shape
-・Detail
+・Detail (Texture)
 ・Pattern
 
 
