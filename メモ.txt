@@ -1,61 +1,17 @@
-﻿■ToDo
-○クライアント
-・エラーアクション 設計
-・処理整理
-・デバッグ
+﻿■準備
+○エラーアクション設計 (Public)
+・カラー
+・Remove
 
-○忘年会 準備
-・プレゼント用意
-・クイズ用意
- 
-
-○Surface To Copernicus 検証
-・Houdini20 5「Copernicusを使用したテクスチャ作成の基本」
-
-○Pompidue Pattern (Box) 多様化
-・Pattern 複数用意(×3)
- -Size(Volume, Module)
- -カラー
-・Volume(Surface) 分岐
-・City 検証
-
-
-■準備
-○[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
-
-○Public ドキュメント
-※調査項目 整理
-・実務の課題
-
-△Sample Data 調査
-・Guidelines for Structuring USD Assets
+○Surface To Copernicus Study
 
 
 
 ■Public
 ○クライアント
-・マニュアル整理 (仕様整理)
+・※エラーアクション 設計
 ・デバッグ
 ・処理整理
- ーログ
-
-○忘年会 準備
-・カーテン全開
-・クイズ用意
-・プレゼント用意
- 
-●クイズ
-・TA問題 (Coyoteブログネタ)
-・中村さん(写真)
-・名前 漢字クイズ
-
-●プレゼント
-・※物産展
-・トイザらス
-・蔦屋書店
-・Itoya
-・食品系
-
 
 
 ■Study
@@ -85,7 +41,7 @@
 
 ○OpenUSD事例 Study
 •[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
- -シェーダー
+ -ショットビルド
 •[CEDEC2017] ピクサーUSD 入門新たなコンテンツパイプラインを構築する
 ・CEDIL(https://cedil.cesa.or.jp/cedil_sessions/search?q=usd)
 
@@ -167,10 +123,9 @@
 
 ■Pompidue
 ○Pompidue Pattern (Box) 多様化
-・Pattern 複数用意(×3)
+・Pattern 複数用意
  -Size(Volume, Module)
  -カラー
-・Volume(Surface) 分岐
 ・City 検証
 
 △Pompidue Pattern (Pipe) 多様化 

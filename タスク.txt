@@ -1,6 +1,6 @@
 ■年末年始
 ・Private
-・MaterialX File Format Plugin 改修
+・Open_USD
  -※Guidelines for Structuring USD Assets
 ・Rapture City
  -Volume Design
