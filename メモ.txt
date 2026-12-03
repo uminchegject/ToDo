@@ -1,6 +1,35 @@
-﻿※昼読書の目安は10分
- ーお茶くみの際にスマホを持つ
-※昼作業準備 (Public + Private)
+﻿■ToDo
+○クライアント
+・エラーアクション 設計
+・処理整理
+・デバッグ
+
+○忘年会 準備
+・プレゼント用意
+・クイズ用意
+ 
+
+○Surface To Copernicus 検証
+・Houdini20 5「Copernicusを使用したテクスチャ作成の基本」
+
+○Pompidue Pattern (Box) 多様化
+・Pattern 複数用意(×3)
+ -Size(Volume, Module)
+ -カラー
+・Volume(Surface) 分岐
+・City 検証
+
+
+■準備
+○[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
+
+○Public ドキュメント
+※調査項目 整理
+・実務の課題
+
+△Sample Data 調査
+・Guidelines for Structuring USD Assets
+
 
 
 ■Public
@@ -31,6 +60,9 @@
 
 ■Study
 ○For Each & Compile Block Study
+・5分 で HOUDINI 11 | FOREACH ループ
+・【ゼロから始めるHoudini】 10 - 処理の効率を考えよう
+
 
 ○UV周り操作 Study
 ・Maya スターターブック (BaseStudy)
@@ -100,7 +132,6 @@
 ・texture Detail 実装
  ー金
  ー△MaterialX
-・Surface To Copernicus
 ・Shape 複数用意
 
 ○ArlDeco Pattern 検証
@@ -140,8 +171,7 @@
  -Size(Volume, Module)
  -カラー
 ・Volume(Surface) 分岐
-
-○City 検証
+・City 検証
 
 △Pompidue Pattern (Pipe) 多様化 
 ・Randomly
