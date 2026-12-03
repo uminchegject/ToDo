@@ -107,11 +107,19 @@
 
 
 ■Pompidue
-○Pompidue Pattern (Box) 多様化
-・Pattern 複数用意
- -Size(Volume, Module)
- -カラー
-・City 検証
+○Pompidue Pattern 検証準備
+・組み合わせ処理
+・位置調整
+ -tube
+ -box
+・Pattern 用意
+ -Size
+ -Color
+
+○Pattern 検証
+・Box1
+・Box2
+・Tube
 
 △Pompidue Pattern (Pipe) 多様化 
 ・Randomly
