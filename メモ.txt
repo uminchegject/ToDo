@@ -1,6 +1,31 @@
-﻿■Public
+﻿○クライアント
+・デバッグ
+・△処理整理
+
+○Rapture Pattern 検証準備
+・Surface To Copernicus 調査＆検証
+・Detail 検証処理
+
+○Pompidue Pattern 検証準備
+・組み合わせ処理
+・位置調整
+ -tube
+ -box
+・Pattern 用意
+ -Size
+ -Color
+
+
+■準備
+○Public ドキュメント
+・ベースドキュメント
+
+
+
+■Public
 ○クライアント
-・※エラーアクション (Remove)
+・※エラーアクション設計 
+ -Remove
 ・デバッグ
 ・処理整理
 
@@ -11,7 +36,6 @@
 
 ○UV周り操作 Study
 ・Maya スターターブック (BaseStudy)
-・△Houdini
 
 
 ●USD Study
