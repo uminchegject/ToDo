@@ -1,5 +1,11 @@
 ﻿■Study
 ○パイプライン Study (CEDEC)
+・FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
+https://cedil.cesa.or.jp/cedil_sessions/view/2749
+・アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
+https://cedil.cesa.or.jp/cedil_sessions/view/1156
+・アーティストに優しいマテリアル構築パイプライン
+https://cedil.cesa.or.jp/cedil_sessions/view/583
 
 ○For Each & Compile Block Study
 ・【ゼロから始めるHoudini】 10 - 処理の効率を考えよう
