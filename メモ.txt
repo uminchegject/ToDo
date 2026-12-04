@@ -8,9 +8,12 @@
 ・Maya スターターブック (BaseStudy)
 
 
+○日本語ドキュメント 調査 (復讐)
+・CEDEC
+・レインカーネーション
+
 ●USD Study
 ・Public ドキュメント
-・Cedec 資料
 ・Guidelines for Structuring USD Assets
  -Sample USD
 ・Solaris
@@ -22,9 +25,7 @@
 ・Schema
 ・Compositiion
 
-○[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
-
-○Guidelines for Structuring USD Assets
+△Guidelines for Structuring USD Assets
 ・Sample Data
 
 △USD ASSET BUILDING WITH SOLARIS
