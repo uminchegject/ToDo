@@ -1,12 +1,4 @@
-﻿■Public
-○クライアント
-・※エラーアクション設計 
- -Remove
-・デバッグ
-・処理整理
-
-
-■Study
+﻿■Study
 ○パイプライン Study (CEDEC)
 
 ○For Each & Compile Block Study
@@ -27,7 +19,8 @@
  -usdMtlx
 
 ○Public ドキュメント
-・ベースドキュメント
+・Schema
+・Compositiion
 
 ○[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
 
@@ -60,10 +53,19 @@
 ・Terrain 整理
 ・Building Generator
 
-○ArlDeco Pattern 検証
+○ArlDeco Pattern 設計
 ・Shape
 ・Detail (Texture)
 ・Pattern
+
+○Pattern 実装
+・Shape
+
+⚪︎Detail Study
+・Copernicus & Texture
+
+○レンダリング Study
+
 
 △Terrain 整理
 ・Terrain
@@ -97,7 +99,7 @@
 
 
 ■Pompidue
-○Pattern 検証
+○Pattern 設計 (複雑化)
 ・Randomly (Pipe)
  ーInocence
 ・Size(Volume, Module)
@@ -140,3 +142,12 @@
 ●Reference
 ・カプセルタワー
 ・ポンピドゥーセンター
+
+
+
+■Public
+○クライアント
+・※エラーアクション設計 
+ -Remove
+・処理整理
+・提出
