@@ -9,7 +9,6 @@
 ○For Each & Compile Block Study
 ・【ゼロから始めるHoudini】 10 - 処理の効率を考えよう
 
-
 ○UV周り操作 Study
 ・Maya スターターブック (BaseStudy)
 ・△Houdini
@@ -34,7 +33,7 @@
 •[CEDEC2017] ピクサーUSD 入門新たなコンテンツパイプラインを構築する
 ・CEDIL(https://cedil.cesa.or.jp/cedil_sessions/search?q=usd)
 
-○Guidelines for Structuring USD Assets
+△Guidelines for Structuring USD Assets
 ・Sample Data
 
 △USD ASSET BUILDING WITH SOLARIS
