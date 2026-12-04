@@ -1,28 +1,4 @@
-﻿○クライアント
-・デバッグ
-・△処理整理
-
-○Rapture Pattern 検証準備
-・Surface To Copernicus 調査＆検証
-・Detail 検証処理
-
-○Pompidue Pattern 検証準備
-・組み合わせ処理
-・位置調整
- -tube
- -box
-・Pattern 用意
- -Size
- -Color
-
-
-■準備
-○Public ドキュメント
-・ベースドキュメント
-
-
-
-■Public
+﻿■Public
 ○クライアント
 ・※エラーアクション設計 
  -Remove
@@ -31,6 +7,8 @@
 
 
 ■Study
+○パイプライン Study (CEDEC)
+
 ○For Each & Compile Block Study
 ・【ゼロから始めるHoudini】 10 - 処理の効率を考えよう
 
@@ -51,13 +29,9 @@
 ○Public ドキュメント
 ・ベースドキュメント
 
-○OpenUSD事例 Study
-•[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
- -ショットビルド
-•[CEDEC2017] ピクサーUSD 入門新たなコンテンツパイプラインを構築する
-・CEDIL(https://cedil.cesa.or.jp/cedil_sessions/search?q=usd)
+○[CEDEC2021] パイプライン開発者が知っておきたいUSDの使い方
 
-△Guidelines for Structuring USD Assets
+○Guidelines for Structuring USD Assets
 ・Sample Data
 
 △USD ASSET BUILDING WITH SOLARIS
@@ -72,8 +46,6 @@
  -reader.cpp 修正
 
 
-△パイプライン Study (CEDEC)
-
 △Codex Study
 ※コーディングAI 検証 
 ※File Format Plugin 実装準備
@@ -84,25 +56,21 @@
 
 
 ■Rapture City
-・Terrain 整理
 ・Cops Study & 検証
+・Terrain 整理
 ・Building Generator
-
-○Terrain 整理
-・Terrain
- -断崖
-・Mask + Scatter
- -Building
- -△岩
-
-
-○Surface To Copernicus 調査＆検証
 
 ○ArlDeco Pattern 検証
 ・Shape
 ・Detail (Texture)
 ・Pattern
 
+△Terrain 整理
+・Terrain
+ -断崖
+・Mask + Scatter
+ -Building
+ -△岩
 
 △Building Generator
 ※Topsデザイン
@@ -125,27 +93,12 @@
 ・Houdiniで街のある景観をつくる！(https://qiita.com/okada_takuya/items/ac2e07d5892b418c4cfa)
 ・Marvel’s Spider-Man,  meet Houdini(https://www.youtube.com/watch?v=D0ERCi9mMZg)
 
-
 △USD化
 
 
 ■Pompidue
-○Pompidue Pattern 検証準備
-・組み合わせ処理
-・位置調整
- -tube
- -box
-・Pattern 用意
- -Size
- -Color
-
 ○Pattern 検証
-・Box1
-・Box2
-・Tube
-
-△Pompidue Pattern (Pipe) 多様化 
-・Randomly
+・Randomly (Pipe)
  ーInocence
 ・Size(Volume, Module)
 ・カラー
