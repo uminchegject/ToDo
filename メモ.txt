@@ -1,4 +1,11 @@
 ﻿■Study
+○UV周り操作 Study
+・Maya スターターブック (BaseStudy)
+
+○For Each & Compile Block Study
+・【ゼロから始めるHoudini】 10 - 処理の効率を考えよう
+
+
 ○パイプライン Study (CEDEC)
 ・FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
 https://cedil.cesa.or.jp/cedil_sessions/view/2749
@@ -7,19 +14,11 @@ https://cedil.cesa.or.jp/cedil_sessions/view/1156
 ・アーティストに優しいマテリアル構築パイプライン
 https://cedil.cesa.or.jp/cedil_sessions/view/583
 
-○For Each & Compile Block Study
-・【ゼロから始めるHoudini】 10 - 処理の効率を考えよう
-
-○UV周り操作 Study
-・Maya スターターブック (BaseStudy)
-
-
-○日本語ドキュメント 調査 (復讐)
-・CEDEC
-・レインカーネーション
-
 ●USD Study
 ・Public ドキュメント
+・Cedec
+・日本語ドキュメント
+・Tutorial 確認
 ・Guidelines for Structuring USD Assets
  -Sample USD
 ・Solaris
@@ -30,6 +29,15 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ○Public ドキュメント
 ・Schema
 ・Compositiion
+
+○Cedil 資料再確認
+・『グランツーリスモ７』開発におけるUSD活用事例(事例)
+・パイプライン開発者が知っておきたいUSDの使い方(Study)
+
+○日本語ドキュメント
+・reincarnation_tech (https://fereria.github.io/reincarnation_tech/usd)
+
+○Project Tutorial
 
 △Guidelines for Structuring USD Assets
 ・Sample Data
@@ -72,6 +80,8 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ・Copernicus & Texture
 
 ○レンダリング Study
+・CopNetwork + Merge
+・Solaris
 
 
 △Terrain 整理
@@ -80,6 +90,7 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ・Mask + Scatter
  -Building
  -△岩
+
 
 △Building Generator
 ※Topsデザイン
