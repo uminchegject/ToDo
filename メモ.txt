@@ -5,6 +5,14 @@
 ・Size(Volume, Module)
 ・カラー
 
+●Design
+※Modular Modeling
+・規格デザイン
+・ハイラインデザイン
+・バリエーション
+ -Frame
+ -Module(Box)
+
 ●UnitParam
 ・数
 ・サイズ
@@ -18,14 +26,6 @@
 　ーSize
 　ーColor
 　ーIn Out
-
-●Design
-※Frame Unit ベース
-・規格デザイン
-・ハイラインデザイン
-・バリエーション
- -Frame
- -Module(Box)
 
 ●資料
 ・Night City
