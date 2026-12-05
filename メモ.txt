@@ -19,14 +19,6 @@
 　ーColor
 　ーIn Out
 
-●資料
-・Night City
-・イノセンス
-
-
-■Metaborithum City
-※City Projcetは明確なモチーフを用意する
-
 ●Design
 ※Frame Unit ベース
 ・規格デザイン
@@ -35,13 +27,9 @@
  -Frame
  -Module(Box)
 
-●背景(Terrain)
-・川
-・建物高さ
-
-●Reference
-・カプセルタワー
-・ポンピドゥーセンター
+●資料
+・Night City
+・イノセンス
 
 
 

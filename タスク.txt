@@ -1,7 +1,7 @@
 ■年末年始
 ・Private
 ・Open_USD
- -※Guidelines for Structuring USD Assets
+ -Guidelines for Structuring USD Assets
 ・Rapture City
  -Volume Design
  -Detail Design
