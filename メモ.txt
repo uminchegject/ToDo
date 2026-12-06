@@ -1,95 +1,9 @@
-﻿■Pompidue
-○Pattern 設計 (複雑化)
-・Randomly (Pipe)
- ーInocence
-・Size(Volume, Module)
-・カラー
-
-●Design
-※Modular Modeling
-・規格デザイン
-・ハイラインデザイン
-・バリエーション
- -Frame
- -Module(Box)
-
-●UnitParam
-・数
-・サイズ
-・カラー
-
-●Pompidue Pattern
-・Box Pattern
-　ーSize
-　ーColor
-・Pipe Pattern
-　ーSize
-　ーColor
-　ーIn Out
-
-●資料
-・Night City
-・イノセンス
-
-
-
-■Rapture City
-・Cops Study & 検証
-・Terrain 整理
-・Building Generator
-
-○ArlDeco Pattern 設計
-・Shape
-・Detail (Texture)
-・Pattern
-
-○Pattern 実装
-・Shape
-
-○Detail Study
-・Copernicus & Texture
-
-
-△Terrain 整理
-・Terrain
- -断崖
-・Mask + Scatter
- -Building
- -△岩
-
-
-△Building Generator
-※Topsデザイン
-・Design 設計
- -Volume Design
- -Detail Design (Copernicus)
-・バリエーション 検証
- -固定パラメーターを複数用意
-
-●バリエーション
-・Base Volume
- -Pattern Num
- -Pattern Size
-・Detail
- -Vertical or Horizontal
- -Pattern Size
-・色
-
-●資料
-・Houdiniで街のある景観をつくる！(https://qiita.com/okada_takuya/items/ac2e07d5892b418c4cfa)
-・Marvel’s Spider-Man,  meet Houdini(https://www.youtube.com/watch?v=D0ERCi9mMZg)
-
-△USD化
-
-
-
-■Public
+﻿■Public
 ○エラーアクション設計
 ・※AIで調査
 
 ○クライアント
-・※エラーアクション設計 
- -Remove
+・エラーアクション 実装
 ・処理整理
 ・提出
 
@@ -157,3 +71,86 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ・初めてのCodex
 ・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
 ・△Cloude Code
+
+
+
+■Rapture City
+・Cops Study & 検証
+・Terrain 整理
+・Building Generator
+
+○ArlDeco Pattern 設計
+・Shape
+・Detail (Texture)
+・Pattern
+
+○Pattern 実装
+・Shape
+
+○Detail Study
+・Copernicus & Texture
+
+
+△Terrain 整理
+・Terrain
+ -断崖
+・Mask + Scatter
+ -Building
+ -△岩
+
+
+△Building Generator
+※Topsデザイン
+・Design 設計
+ -Volume Design
+ -Detail Design (Copernicus)
+・バリエーション 検証
+ -固定パラメーターを複数用意
+
+●バリエーション
+・Base Volume
+ -Pattern Num
+ -Pattern Size
+・Detail
+ -Vertical or Horizontal
+ -Pattern Size
+・色
+
+●資料
+・Houdiniで街のある景観をつくる！(https://qiita.com/okada_takuya/items/ac2e07d5892b418c4cfa)
+・Marvel’s Spider-Man,  meet Houdini(https://www.youtube.com/watch?v=D0ERCi9mMZg)
+
+
+
+■Pompidue
+○Pattern 設計 (複雑化)
+・Randomly (Pipe)
+ ーInocence
+・Size(Volume, Module)
+・カラー
+
+●Design
+※Modular Modeling
+・規格デザイン
+・ハイラインデザイン
+・バリエーション
+ -Frame
+ -Module(Box)
+
+●UnitParam
+・数
+・サイズ
+・カラー
+
+●Pompidue Pattern
+・Box Pattern
+　ーSize
+　ーColor
+・Pipe Pattern
+　ーSize
+　ーColor
+　ーIn Out
+
+●資料
+・Night City
+・イノセンス
