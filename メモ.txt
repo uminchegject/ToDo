@@ -123,11 +123,12 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 
 
 ■Pompidue
-○Pattern 設計 (複雑化)
-・Randomly (Pipe)
- ーInocence
-・Size(Volume, Module)
-・カラー
+○複雑化 検証
+※Pattern Base
+・Pipe
+ ーIn Out (Ranodmly)
+・Box
+ ー複数レイヤー
 
 ●Design
 ※Modular Modeling
@@ -144,12 +145,12 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 
 ●Pompidue Pattern
 ・Box Pattern
-　ーSize
-　ーColor
+ ーSize
+ ーColor
 ・Pipe Pattern
-　ーSize
-　ーColor
-　ーIn Out
+ ーSize
+ ーColor
+ ーIn Out
 
 ●資料
 ・Night City
