@@ -1,32 +1,6 @@
-﻿■ToDo
+﻿■Public
 ○クライアント
-・提出
-・整理
-
-○複雑化 検証
-※Pattern Base
-・Pipe
- ーIn Out (Ranodmly)
-・Box
- ー複数レイヤー
-
-
-■準備
-△【ゼロから始めるHoudini】 10 - 処理の効率を考えよう
-
-○パイプライン Study (CEDEC)
-・資料確認
-
-○USD Study
-・Public ドキュメント
-・Cedil 資料
-
-○Cops 検証
-
-
-
-■Public
-○クライアント
+・再確認
 ・提出
 ・整理
 
