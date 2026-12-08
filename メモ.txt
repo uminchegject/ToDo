@@ -76,6 +76,9 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ・Terrain 整理
 ・Building Generator
 
+⚪︎ArlDeco Pattern 実装準備
+・Simple Pattern で建物の検証
+
 ○ArlDeco Pattern 設計
 ・Shape
 ・Detail (Texture)
