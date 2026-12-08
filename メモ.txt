@@ -1,34 +1,8 @@
-﻿■ToDo
+﻿■Public
 ○クライアント
-・ドキュメント作成
-・MR
-・報告
+・ライブ展開対応
 
-○ArlDeco Pattern 実装準備
-・Simple Pattern で建物の検証
-
-○複雑化 検証
-※Pattern Base
-・Pipe
- ーIn Out (Ranodmly)
-・Box
- ー複数レイヤー
-
-
-■準備
-○パイプライン Study
-・CEDEC資料
-
-○USD Study
-・Public ドキュメント
-・CEDEC資料
-
-
-■Public
-○クライアント
-・再確認
-・提出
-・整理
+○行動指標研修 準備
 
 ○袋詰め
 
