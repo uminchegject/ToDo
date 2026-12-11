@@ -1,14 +1,26 @@
-﻿■Public
+﻿■ToDo
 ○Task 反省
 ・事前準備(目標設定)
 ・言語化
 
-○クライアント
-・UV 修正
+○パイプライン Study (CEDEC)
+・アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
 
-○袋詰め
+○Pompidou Pattern 検証
+※Pattern Base
+・Pipe
+ ーIn Out (Ranodmly)
+・Box
+ ー複数レイヤー
 
-○Anker セール
+●Design
+※Modular Modeling
+・規格デザイン
+・ハイラインデザイン
+・バリエーション
+ -Frame
+ -Module(Box)
+
 
 
 ■Study
@@ -160,3 +172,12 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ●資料
 ・Night City
 ・イノセンス
+
+
+
+■Public
+
+○クライアント
+・UV 修正
+
+○袋詰め

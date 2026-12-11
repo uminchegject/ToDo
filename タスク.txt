@@ -1,7 +1,7 @@
 ■年末年始
 ・Private
-・Open_USD
- -Guidelines for Structuring USD Assets
+・PipeLine
+ -Open_USD
 ・Rapture City
  -Volume Design
  -Detail Design
@@ -10,6 +10,8 @@
 
 
 ■Private
+○Anker セール
+
 ○液体廃棄
 ・廃油処理箱(ヨドバシ)
 
