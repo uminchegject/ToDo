@@ -1,25 +1,34 @@
 ﻿■ToDo
-○Task 反省
-・事前準備(目標設定)
-・言語化
+※家事の合間にカフェに行く
+ -日曜日は作業はせず翌週の計画をする
+ -朝はBGMを流しながら家事
+ -車の場合は9時頃には出発
 
-○パイプライン Study (CEDEC)
+●タスク事前準備
+・ゴールの明確化
+・事前調査 (言語化)
+
+○パイプライン Study
 ・アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
+ -本
 
-○Pompidou Pattern 検証
-※Pattern Base
-・Pipe
- ーIn Out (Ranodmly)
-・Box
- ー複数レイヤー
+○USD Study
+・Public
 
-●Design
-※Modular Modeling
-・規格デザイン
-・ハイラインデザイン
-・バリエーション
- -Frame
- -Module(Box)
+○Rapture City
+・ArlDeco Pattern 検証
+ -Copernicus
+
+○Pompidou City
+・Pattern 複雑化検証
+
+
+
+■Public
+○クライアント
+・UV 修正
+
+○袋詰め
 
 
 
@@ -172,12 +181,3 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ●資料
 ・Night City
 ・イノセンス
-
-
-
-■Public
-
-○クライアント
-・UV 修正
-
-○袋詰め
