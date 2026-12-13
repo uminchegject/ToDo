@@ -1,38 +1,21 @@
-﻿■ToDo
-※家事の合間にカフェに行く
- -日曜日は作業はせず翌週の計画をする
- -朝はBGMを流しながら家事
- -車の場合は9時頃には出発
-
-●タスク事前準備
-・ゴールの明確化
-・事前調査 (言語化)
-
-○パイプライン Study
-・アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
- -本
-
-○USD Study
-・Public
-
-○Rapture City
-・ArlDeco Pattern 検証
- -Copernicus
-
-○Pompidou City
-・Pattern 複雑化検証
-
-
-
-■Public
+﻿■Public
 ○クライアント
 ・UV 修正
+
+○クイズ整理
 
 ○袋詰め
 
 
 
 ■Study
+・Public Study
+・パイプライン Study
+ -アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン (本準備)
+・USD Study
+ -Publicドキュメント
+
+
 ○UV周り操作 Study
 ・Maya スターターブック (BaseStudy)
 
@@ -41,12 +24,13 @@
 
 
 ○パイプライン Study (CEDEC)
-・FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
-https://cedil.cesa.or.jp/cedil_sessions/view/2749
 ・アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
 https://cedil.cesa.or.jp/cedil_sessions/view/1156
+・FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
+https://cedil.cesa.or.jp/cedil_sessions/view/2749
 ・アーティストに優しいマテリアル構築パイプライン
 https://cedil.cesa.or.jp/cedil_sessions/view/583
+
 
 ●USD Study
 ・Public ドキュメント
@@ -98,7 +82,8 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 
 
 ■Rapture City
-・Cops Study & 検証
+・ArlDeco Pattern 検証
+ -Copernicus
 ・Terrain 整理
 ・Building Generator
 
@@ -149,6 +134,8 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 
 
 ■Pompidue
+・Pattern複雑化　検証
+
 ○複雑化 検証
 ※Pattern Base
 ・Pipe
