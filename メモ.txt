@@ -1,4 +1,18 @@
-﻿■準備
+﻿■Design
+○Rapture City
+・ArlDeco Pattern
+ -Vertical Window
+
+○Randomly Layer
+※Pattern Base
+・Pipe
+ -In Out (Ranodmly)
+・Box
+ -Size
+ -Color
+
+
+■準備
 ○Pythonパッケージマネージャー Study
 ※uv, toml
 ・Python パッケージマネージャーとは
@@ -14,17 +28,6 @@ https://polygonote.com/2019_1211_12128/
  -GPT(https://chatgpt.com/c/6b1fcdd2-ac7c-83e8-a328-b9b65a3f54d8)
  -△ポリゴノート USD 調査
 ・△Tutorial
-
-
-○Rapture City
-・ArlDeco Pattern
-
-○複雑化 検証
-※Pattern Base
-・Pipe
- ーIn Out (Ranodmly)
-・Box
- ー複数レイヤー
 
 
 
