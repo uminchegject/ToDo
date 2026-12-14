@@ -1,4 +1,39 @@
-﻿■Public
+﻿■ToDo
+○クライアント
+・uv検証準備
+・UVツール 修正
+
+△クイズ整理
+
+
+○複雑化 検証
+※Pattern Base
+・Pipe
+ ーIn Out (Ranodmly)
+・Box
+ ー複数レイヤー
+
+△Rapture City
+・ArlDeco Pattern 
+
+
+
+■準備
+○Public Study
+・Poetry & uv
+
+○USD Study
+※PipeLine Study
+・Tutorial
+・PixarのUSDパイプライン
+・AutoDesk- ゲーム制作スタジオを未来に描く
+・Solaris で MaterialXファイルを保存して、再利用する
+
+△Cedec資料 Study
+
+
+
+■Public
 ○クライアント
 ・UV 修正
 
