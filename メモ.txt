@@ -1,41 +1,32 @@
-﻿■ToDo
-○クライアント
-・uv検証準備
-・UVツール 修正
+﻿■準備
+○Pythonパッケージマネージャー Study
+※uv, toml
+・※Pythonパッケージ管理ツール比較（pipenv / poetry / uv）
+https://zenn.dev/sf_tech_1026/articles/python-package-managers-tool
+・2025年末に送る、Pythonパッケージマネージャ(uv/pip/poetry/conda)の知識地図
+https://note.com/shibats/n/nc12d2e78ad8e
 
-△クイズ整理
-
-
-○複雑化 検証
-※Pattern Base
-・Pipe
- ーIn Out (Ranodmly)
-・Box
- ー複数レイヤー
-
-△Rapture City
-・ArlDeco Pattern 
-
-
-
-■準備
-○Public Study
-・Poetry & uv
-
-○USD Study
-※PipeLine Study
-・Tutorial
+○USD & PipeLine Study
 ・PixarのUSDパイプライン
-・AutoDesk- ゲーム制作スタジオを未来に描く
-・Solaris で MaterialXファイルを保存して、再利用する
+https://polygonote.com/2019_1211_12128/
+ -△ポリゴノート USD 調査
+・△Tutorial
 
-△Cedec資料 Study
+○Rapture City
+・ArlDeco Pattern
 
 
 
 ■Public
-○クライアント
-・UV 修正
+○Pythonパッケージマネージャー Study
+・※uv
+・poetry
+・toml
+
+○Public
+・maya側対応調査
+・検証内容 整理
+
 
 ○クイズ整理
 
@@ -44,21 +35,16 @@
 
 
 ■Study
-・Public Study
+・Base Study
 ・パイプライン Study
- -アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン (本準備)
 ・USD Study
- -Publicドキュメント
 
 
 ○UV周り操作 Study
 ・Maya スターターブック (BaseStudy)
 
-○For Each & Compile Block Study
-・【ゼロから始めるHoudini】 10 - 処理の効率を考えよう
 
-
-○パイプライン Study (CEDEC)
+△パイプライン Study (CEDEC)
 ・アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
 https://cedil.cesa.or.jp/cedil_sessions/view/1156
 ・FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
@@ -79,18 +65,18 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ・materialX
  -usdMtlx
 
+○Project Tutorial
+
 ○Public ドキュメント
 ・Schema
 ・Compositiion
 
-○Cedil 資料再確認
-・『グランツーリスモ７』開発におけるUSD活用事例(事例)
-・パイプライン開発者が知っておきたいUSDの使い方(Study)
-
-○日本語ドキュメント
+△日本語ドキュメント
 ・reincarnation_tech (https://fereria.github.io/reincarnation_tech/usd)
 
-○Project Tutorial
+△Cedil 資料再確認
+・『グランツーリスモ７』開発におけるUSD活用事例(事例)
+・パイプライン開発者が知っておきたいUSDの使い方(Study)
 
 △Guidelines for Structuring USD Assets
 ・Sample Data
