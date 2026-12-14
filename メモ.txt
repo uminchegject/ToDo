@@ -1,13 +1,13 @@
 ﻿■Design
 ○Rapture City
-・ArlDeco Pattern
+・ArlDeco Pattern (Multi Layer)
  -Vertical Window
 
 ○Randomly Layer
 ※Pattern Base
-・Pipe
- -In Out (Ranodmly)
-・Box
+・Pipe (Ranodmly)
+ -In Out 
+・Box (Multi Layer)
  -Size
  -Color
 
