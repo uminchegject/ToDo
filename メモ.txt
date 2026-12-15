@@ -1,33 +1,38 @@
-﻿■Design
-○Rapture City
-・ArlDeco Pattern (Multi Layer)
- -Vertical Window
+﻿■ToDo
+○Public
+・uv検証 ドキュメント準備 (メモ)
+・UVツール 修正
 
-○Randomly Layer
-※Pattern Base
-・Pipe (Ranodmly)
- -In Out 
-・Box (Multi Layer)
- -Size
- -Color
+○クイズ整理
+
+○レビュー会 準備
+・年末最後をテーマ
+・1年のレビュー会の振り替えり
+　ー可視化
+　ーTAチームのスキルセット可視化
+
+
+○Vertical Window Pattern 検証
+・Shape & Pattern
+・To Object
+
+○Box Multi Layer 検証
+・Size
+・Color
+
 
 
 ■準備
-○Pythonパッケージマネージャー Study
-※uv, toml
-・Python パッケージマネージャーとは
-https://chatgpt.com/s/t_6b1fcd85770481919a99fb91c05a4eeb
-・Pythonパッケージ管理ツール比較（pipenv / poetry / uv）
-https://zenn.dev/sf_tech_1026/articles/python-package-managers-tool
-・2025年末に送る、Pythonパッケージマネージャ(uv/pip/poetry/conda)の知識地図
-https://note.com/shibats/n/nc12d2e78ad8e
+○uvドキュメント 調査
+・使用手順
 
-○USD & PipeLine Study
-・PixarのUSDパイプライン
-https://polygonote.com/2019_1211_12128/
- -GPT(https://chatgpt.com/c/6b1fcdd2-ac7c-83e8-a328-b9b65a3f54d8)
- -△ポリゴノート USD 調査
-・△Tutorial
+○Pixar's USD Pipeline Study
+※PipeLine & USD Study
+・他Study項目整理
+
+△ポリゴノート USD 調査
+
+△Tutorial
 
 
 
@@ -122,16 +127,13 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ・Terrain 整理
 ・Building Generator
 
-○ArlDeco Pattern 実装準備
-・Simple Pattern で建物の検証
 
-○ArlDeco Pattern 設計
+○ArlDeco Pattern 実装
+※Multi Layer (Blend)
 ・Shape
+ -Vertical Window
 ・Detail (Texture)
 ・Pattern
-
-○Pattern 実装
-・Shape
 
 ○Detail Study
 ・Copernicus & Texture
@@ -171,12 +173,13 @@ https://cedil.cesa.or.jp/cedil_sessions/view/583
 ■Pompidue
 ・Pattern複雑化　検証
 
-○複雑化 検証
+○Randomly & Multi Layer 検証
 ※Pattern Base
-・Pipe
- ーIn Out (Ranodmly)
-・Box
- ー複数レイヤー
+・Pipe (Ranodmly)
+ -In Out 
+・Box (Multi)
+ -Size
+ -Color
 
 ●Design
 ※Modular Modeling
