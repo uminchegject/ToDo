@@ -1,8 +1,21 @@
-﻿■準備
+﻿■ToDo
+○Vertical Window Pattern 検証
+・Shape & Pattern
+・To Object
+
+○Box Multi Layer 検証
+・Size
+・Color
+
+
+
+■準備
 ○uvドキュメント 調査
 ※項目確認
 ・Introduction
 https://docs.astral.sh/uv/#tools
+・Getting Started
+https://docs.astral.sh/uv/getting-started/
 
 ○Pixar's USD Pipeline Study
 ※PipeLine & USD Study
@@ -11,17 +24,8 @@ https://polygonote.com/2019_1211_12128/
 △ポリゴノート USD 調査
 ・ゲーム開発パイプラインにUSDを実装する。ポリフォニー・デジタル社インタビュー
 https://polygonote.com/2023_0320_19481/
-
-
-
-■ToDo
-○Vertical Window Pattern 検証
-・Shape & Pattern
-・To Object
-
-○Box Multi Layer 検証
-・Size
-・Color
+・GPT
+https://chatgpt.com/s/t_6b212ae5a97c819190e546cf7c98d35e
 
 
 
