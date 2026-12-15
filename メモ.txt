@@ -1,11 +1,15 @@
-﻿■ToDo
-○Vertical Window Pattern 検証
-・Shape & Pattern
-・To Object
+﻿■Design
+○Rapture City
+・ArlDeco Pattern
+ -Shape
+ -Pattern
 
-○Box Multi Layer 検証
-・Size
-・Color
+○Randomly Layer 実装
+※Pattern Base
+・Pipe
+ -In Out (Ranodmly)
+・Box
+ -Empty
 
 
 
@@ -18,6 +22,7 @@ https://docs.astral.sh/uv/#tools
 https://docs.astral.sh/uv/getting-started/
 
 ○Pixar's USD Pipeline Study
+※映像 or ゲーム
 ※PipeLine & USD Study
 https://polygonote.com/2019_1211_12128/
 
