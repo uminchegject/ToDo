@@ -45,8 +45,8 @@ https://chatgpt.com/s/t_6b212ae5a97c819190e546cf7c98d35e
 ○レビュー会 準備
 ・年末最後をテーマ
 ・1年のレビュー会の振り替えり
-　ー可視化
-　ーTAチームのスキルセット可視化
+ -可視化
+ -TAチームのスキルセット可視化
 
 ○袋詰め
 
@@ -65,51 +65,30 @@ https://chatgpt.com/s/t_6b212ae5a97c819190e546cf7c98d35e
 ○Pixar's USD Pipeline Study
 ※PipeLine & USD Study
 
-△パイプライン Study (CEDEC)
-・アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
-https://cedil.cesa.or.jp/cedil_sessions/view/1156
-・FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
-https://cedil.cesa.or.jp/cedil_sessions/view/2749
-・アーティストに優しいマテリアル構築パイプライン
-https://cedil.cesa.or.jp/cedil_sessions/view/583
+●PipeLine資料
+・CEDIL
+ -アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
+ -FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
+ -アーティストに優しいマテリアル構築パイプライン
 
-
-●USD Study
-・Public ドキュメント
-・Cedec
+●OpenUSD資料
+・Public
+ -Schema
+ -Compositiion
+・CEDIL
+ -『グランツーリスモ７』開発におけるUSD活用事例(事例)
+ -パイプライン開発者が知っておきたいUSDの使い方(Study)
 ・日本語ドキュメント
-・Tutorial 確認
+ -reincarnation_tech
+・Tutorial
+ -公式
 ・Guidelines for Structuring USD Assets
  -Sample USD
 ・Solaris
  -USD ASSET BUILDING WITH SOLARIS
-
-○Project Tutorial
-
-○Public ドキュメント
-・Schema
-・Compositiion
-
-△日本語ドキュメント
-・reincarnation_tech (https://fereria.github.io/reincarnation_tech/usd)
-
-△Cedil 資料再確認
-・『グランツーリスモ７』開発におけるUSD活用事例(事例)
-・パイプライン開発者が知っておきたいUSDの使い方(Study)
-
-△Guidelines for Structuring USD Assets
-・Sample Data
-
-△USD ASSET BUILDING WITH SOLARIS
-・本棚
-
-△materialX Study
-・mtlx.usda構造 (https://chatgpt.com/s/t_6b0a337844588191b25953636f8cb012)
-・mtlx.usda houdini.usda 比較(https://chatgpt.com/c/6b0e8141-1338-83e8-94ed-5758f42325f8)
-・MaterialX FileFormat and Shader Plugin 調査
- -※最適な構造設計(Guidelines for Structuring USD Assets 化)
- -usdaの最適化 (https://chatgpt.com/share/6b0a33e8-873c-83ee-8196-e64b2254702e)
- -reader.cpp 修正
+・FileFormatPlugin
+ -MaterialX
+ -FBX
 
 
 △Codex Study
