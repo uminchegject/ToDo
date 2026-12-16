@@ -1,49 +1,22 @@
-﻿■ToDo
-○Public
-・maya側対応調査
-　ー検証内容整理
-・中間報告準備
-　ー初期調査内容
-・UV修正
-
-△レビュー会 準備
-・年末最後をテーマ
-・1年のレビュー会の振り替えり
- -可視化
- -TAチームのスキルセット可視化
-
-
-○Randomly Layer 実装
-※Pattern Base
-・Pipe
- -In Out (Ranodmly)
-・Box
- -Empty
-
-△Rapture City
-・ArlDeco Pattern
- -Shape
- -Pattern
-
-
-
-■準備
-○PublicUSDドキュメント 整理
-
+﻿■準備
 ○Pixar's USD Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
-・ドキュメント再確認
-・Next
+・Public ドキュメント
+・PixarのUSDパイプライン 
+
+○Solaris Study
+・※Detail (Copernicus & Texture)
+・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
 
 
 
 ■Public
 ○Public
-・maya側対応調査
-　ー検証内容整理
 ・中間報告
 　ー初期調査内容
+・maya側対応調査
+　ー検証内容整理
 ・本検証
 　ードキュメント化
 ・△UV修正
@@ -51,8 +24,8 @@
 ○レビュー会 準備
 ・年末最後をテーマ
 ・1年のレビュー会の振り替えり
- -可視化
- -TAチームのスキルセット可視化
+　ーファミ通ゲーム白書 2026
+　ーCESA ゲーム産業レポート2026
 
 ○袋詰め
 
@@ -71,7 +44,8 @@
 ○Pixar's USD Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
-・PixarのUSDパイプライン (https://polygonote.com/2019_1211_12128/)
+・Public ドキュメント
+・PixarのUSDパイプライン 
 
 ●PipeLine資料
 ・CEDIL
@@ -115,15 +89,19 @@
 ・Building Generator
 
 
+○Solaris Study
+・※Detail (Copernicus & Texture)
+・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
+
 ○ArlDeco Pattern 実装
 ※Multi Layer (Blend)
 ・Shape
- -Vertical Window
 ・Detail (Texture)
 ・Pattern
 
-○Detail Study
-・Copernicus & Texture
+●Shape 設計
+・Shape
+・Pattern
 
 
 △Terrain 整理
