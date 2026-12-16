@@ -10,7 +10,6 @@
 ・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
 
 
-
 ■Public
 ○Public
 ・中間報告
@@ -101,7 +100,12 @@
 
 ●Shape 設計
 ・Shape
+ -Blend
 ・Pattern
+
+●Detail 設計
+・カラー
+・溝
 
 
 △Terrain 整理
@@ -142,9 +146,17 @@
 ※Pattern Base
 ・Pipe (Ranodmly)
  -In Out 
+ -Length
 ・Box (Multi)
  -Size
  -Color
+
+○バリエーション 設計
+・Pipe
+ -Radius
+・Object Design
+ -Box
+ -Frame
 
 ●Design
 ※Modular Modeling
