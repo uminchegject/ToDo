@@ -1,8 +1,17 @@
-﻿■Design
-○Rapture City
-・ArlDeco Pattern
- -Shape
- -Pattern
+﻿■ToDo
+○Public
+・maya側対応調査
+　ー検証内容整理
+・中間報告準備
+　ー初期調査内容
+・UV修正
+
+△レビュー会 準備
+・年末最後をテーマ
+・1年のレビュー会の振り替えり
+ -可視化
+ -TAチームのスキルセット可視化
+
 
 ○Randomly Layer 実装
 ※Pattern Base
@@ -11,19 +20,33 @@
 ・Box
  -Empty
 
+△Rapture City
+・ArlDeco Pattern
+ -Shape
+ -Pattern
+
+
+
+■準備
+○PublicUSDドキュメント 整理
+
+○Pixar's USD Pipeline Study
+※映像 or ゲーム
+※PipeLine & USD Study
+・ドキュメント再確認
+・Next
+
 
 
 ■Public
-○uvドキュメント 調査
-※項目確認
-・Introduction
-https://docs.astral.sh/uv/#tools
-・Getting Started
-https://docs.astral.sh/uv/getting-started/
-
 ○Public
-・ドキュメント化
 ・maya側対応調査
+　ー検証内容整理
+・中間報告
+　ー初期調査内容
+・本検証
+　ードキュメント化
+・△UV修正
 
 ○レビュー会 準備
 ・年末最後をテーマ
@@ -48,7 +71,7 @@ https://docs.astral.sh/uv/getting-started/
 ○Pixar's USD Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
-https://polygonote.com/2019_1211_12128/
+・PixarのUSDパイプライン (https://polygonote.com/2019_1211_12128/)
 
 ●PipeLine資料
 ・CEDIL
