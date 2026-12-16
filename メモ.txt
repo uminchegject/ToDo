@@ -13,30 +13,13 @@
 
 
 
-■準備
+■Public
 ○uvドキュメント 調査
 ※項目確認
 ・Introduction
 https://docs.astral.sh/uv/#tools
 ・Getting Started
 https://docs.astral.sh/uv/getting-started/
-
-○Pixar's USD Pipeline Study
-※映像 or ゲーム
-※PipeLine & USD Study
-https://polygonote.com/2019_1211_12128/
-
-△ポリゴノート USD 調査
-・ゲーム開発パイプラインにUSDを実装する。ポリフォニー・デジタル社インタビュー
-https://polygonote.com/2023_0320_19481/
-・GPT
-https://chatgpt.com/s/t_6b212ae5a97c819190e546cf7c98d35e
-
-
-
-■Public
-○uvドキュメント 調査
-・概要
 
 ○Public
 ・ドキュメント化
@@ -63,7 +46,9 @@ https://chatgpt.com/s/t_6b212ae5a97c819190e546cf7c98d35e
 
 
 ○Pixar's USD Pipeline Study
+※映像 or ゲーム
 ※PipeLine & USD Study
+https://polygonote.com/2019_1211_12128/
 
 ●PipeLine資料
 ・CEDIL
