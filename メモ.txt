@@ -1,13 +1,11 @@
-﻿■準備
+﻿■ToDo
 ○Pixar's USD Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
 ・Public ドキュメント
-・PixarのUSDパイプライン 
 
-
-■Design
 ○Randomly & Multi Layer 検証
+・※カラー化
 ・Pipe (Ranodmly)
  -In Out 
  -Length
@@ -19,13 +17,10 @@
 
 ■Public
 ○Public
-・中間報告
-　ー初期調査内容
 ・maya側対応調査
 　ー検証内容整理
 ・本検証
-　ードキュメント化
-・△UV修正
+・ドキュメント化
 
 ○レビュー会 準備
 ・年末最後をテーマ
@@ -42,7 +37,6 @@
 ・パイプライン Study
 ・USD Study
 
-
 ○UV周り操作 Study
 ・Maya スターターブック (BaseStudy)
 
@@ -50,8 +44,7 @@
 ○Pixar's USD Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
-・Public ドキュメント
-・PixarのUSDパイプライン 
+・Public ドキュメント 
 
 ●PipeLine資料
 ・CEDIL
@@ -93,7 +86,6 @@
  -Copernicus
 ・Terrain 整理
 ・Building Generator
-
 
 ○Solaris Study
 ・※Detail (Copernicus & Texture)
