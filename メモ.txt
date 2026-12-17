@@ -5,9 +5,16 @@
 ・Public ドキュメント
 ・PixarのUSDパイプライン 
 
-○Solaris Study
-・※Detail (Copernicus & Texture)
-・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
+
+■Design
+○Randomly & Multi Layer 検証
+・Pipe (Ranodmly)
+ -In Out 
+ -Length
+・Box (Multi)
+ -Size
+ -Color
+
 
 
 ■Public
