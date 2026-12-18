@@ -1,9 +1,17 @@
 ﻿■ToDo
+○Public
+・maya側対応調査
+　ー検証内容整理
+・本検証
+・ドキュメント化
+
 ○Pixar's USD Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
 ・Public ドキュメント
 
+
+■Design
 ○Randomly & Multi Layer 検証
 ・※カラー化
 ・Pipe (Ranodmly)
