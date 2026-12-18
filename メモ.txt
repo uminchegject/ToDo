@@ -1,15 +1,43 @@
-﻿■Public
-○Public
-・ドキュメント化
-・拡張調査
-
+﻿■ToDo
 ○レビュー会 準備
 ・年末最後をテーマ
 ・1年のレビュー会の振り替えり
 　ーファミ通ゲーム白書 2026
 　ーCESA ゲーム産業レポート2026
 
-○袋詰め
+
+○Pipeline Study
+※映像 or ゲーム
+※PipeLine & USD Study
+・USD Tutorial
+・本
+
+
+○ArlDeco Pattern 実装
+※Multi Layer (Blend)
+・Shape
+・Detail (Texture)
+・Pattern
+
+●Shape 設計
+・Shape
+ -Blend
+・Pattern
+
+●Detail 設計
+・カラー
+・溝
+
+
+○Randomly & Multi Layer 検証
+・△カラー化
+
+○バリエーション 設計
+・Pipe
+ -Radius
+・Object Design
+ -Box
+ -Frame
 
 
 
@@ -40,6 +68,7 @@
  -公式
 ・日本語ドキュメント
  -reincarnation_tech
+ -GameMakers
 ・CEDIL
  -『グランツーリスモ７』開発におけるUSD活用事例(事例)
  -パイプライン開発者が知っておきたいUSDの使い方(Study)
@@ -155,3 +184,18 @@
 ●資料
 ・Night City
 ・イノセンス
+
+
+
+■Public
+○Public
+・ドキュメント化
+・拡張調査
+
+○レビュー会 準備
+・年末最後をテーマ
+・1年のレビュー会の振り替えり
+　ーファミ通ゲーム白書 2026
+　ーCESA ゲーム産業レポート2026
+
+○袋詰め
