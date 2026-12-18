@@ -9,8 +9,10 @@
 ○Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
-・USD Tutorial
 ・本
+・USD
+　ーTutorial
+　ーGameMakers[
 
 
 ○ArlDeco Pattern 実装
@@ -39,6 +41,22 @@
  -Box
  -Frame
 
+
+
+■年末年始
+・Private
+ -ジョジョ
+ -ポイントカード
+・PipeLine
+ -本
+・Open_USD (※Shape + Material)
+ -Tutorial
+・Rapture City
+ -Volume Design
+ -Detail Design (Copernicus)
+・Pompidou Pattern 検証
+ -City化
+ -USD(MaterialX)
 
 
 ■Study
