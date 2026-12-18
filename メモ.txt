@@ -5,21 +5,17 @@
 ・本検証
 ・ドキュメント化
 
-○Pixar's USD Pipeline Study
+○Randomly & Multi Layer 検証 準備
+・△カラー化
+
+
+■準備
+○Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
-・Public ドキュメント
+・USD Tutorial
+・本
 
-
-■Design
-○Randomly & Multi Layer 検証
-・※カラー化
-・Pipe (Ranodmly)
- -In Out 
- -Length
-・Box (Multi)
- -Size
- -Color
 
 
 
@@ -62,17 +58,14 @@
 
 ●OpenUSD資料
 ・Public
- -Schema
- -Compositiion
+・Tutorial
+ -公式
+・日本語ドキュメント
+ -reincarnation_tech
 ・CEDIL
  -『グランツーリスモ７』開発におけるUSD活用事例(事例)
  -パイプライン開発者が知っておきたいUSDの使い方(Study)
-・日本語ドキュメント
- -reincarnation_tech
-・Tutorial
- -公式
 ・Guidelines for Structuring USD Assets
- -Sample USD
 ・Solaris
  -USD ASSET BUILDING WITH SOLARIS
 ・FileFormatPlugin
