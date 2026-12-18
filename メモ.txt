@@ -1,30 +1,7 @@
-﻿■ToDo
+﻿■Public
 ○Public
-・maya側対応調査
-　ー検証内容整理
-・本検証
 ・ドキュメント化
-
-○Randomly & Multi Layer 検証 準備
-・△カラー化
-
-
-■準備
-○Pipeline Study
-※映像 or ゲーム
-※PipeLine & USD Study
-・USD Tutorial
-・本
-
-
-
-
-■Public
-○Public
-・maya側対応調査
-　ー検証内容整理
-・本検証
-・ドキュメント化
+・拡張調査
 
 ○レビュー会 準備
 ・年末最後をテーマ
@@ -45,10 +22,11 @@
 ・Maya スターターブック (BaseStudy)
 
 
-○Pixar's USD Pipeline Study
+○Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
-・Public ドキュメント 
+・USD Tutorial
+・本
 
 ●PipeLine資料
 ・CEDIL
@@ -142,14 +120,8 @@
 ■Pompidue
 ・Pattern複雑化　検証
 
-○Randomly & Multi Layer 検証
-※Pattern Base
-・Pipe (Ranodmly)
- -In Out 
- -Length
-・Box (Multi)
- -Size
- -Color
+○Randomly & Multi Layer 検証 準備
+・△カラー化
 
 ○バリエーション 設計
 ・Pipe
