@@ -11,6 +11,23 @@
  -フリスク
 
 
+●年末年始
+・Private
+ -ジョジョ
+ -ポイントカード
+・PipeLine
+ -本
+・Open_USD (※Shape + Material)
+ -Tutorial
+・Rapture City
+ -Volume Design
+ -Detail Design (Copernicus)
+・Pompidou Pattern 検証
+ -City化
+ -USD(MaterialX)
+
+
+
 ○1年の振り替えり (レビュー会)
 ※CESA ゲーム産業レポート2026
 ・トピック
@@ -64,22 +81,6 @@ https://gamemakers.jp/article/2025_02_05_82481/
 ・レイヤー
 　ーBuidling
 　ーObject
-
-
-■年末年始
-・Private
- -ジョジョ
- -ポイントカード
-・PipeLine
- -本
-・Open_USD (※Shape + Material)
- -Tutorial
-・Rapture City
- -Volume Design
- -Detail Design (Copernicus)
-・Pompidou Pattern 検証
- -City化
- -USD(MaterialX)
 
 
 
