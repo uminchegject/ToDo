@@ -2,9 +2,14 @@
  -斥候
  -お気に入り
 
+※途中でやめたコンテンツは切り捨てる
+ -繰り返すコンテンツを探す
+ -本、ゲーム、動画
+
 
 ■ToDo
 ○Private
+・ゲームアンインストール
 ・通販
  -ゲーム・映像制作パイプライン構築マニュアル 購入
  -スプレー
@@ -15,6 +20,8 @@
 ・Private
  -ジョジョ
  -ポイントカード
+ -PC整理 & 掃除
+ -switch online
 ・PipeLine
  -本
 ・Open_USD (※Shape + Material)
@@ -24,7 +31,6 @@
  -Detail Design (Copernicus)
 ・Pompidou Pattern 検証
  -City化
- -USD(MaterialX)
 
 
 
@@ -67,20 +73,6 @@ https://gamemakers.jp/article/2025_02_05_82481/
 ●Detail 設計
 ・カラー
 ・溝
-
-
-○Random 検証
-※レイヤー(Unit)
-・Pipe
- -Radius (ビル)
-・Object Design
- -Box
- -Frame
-
-●Random 設計
-・レイヤー
-　ーBuidling
-　ーObject
 
 
 
