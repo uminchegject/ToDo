@@ -10,6 +10,17 @@
  -スプレー
 
 
+○Randomly & Multi Layer 検証
+・△カラー化
+
+○バリエーション 設計
+・Pipe
+ -Radius
+・Object Design
+ -Box
+ -Frame
+
+
 ○Detail 実装方法調査
 ※Sample
 ・段々
@@ -28,17 +39,6 @@
 ●Detail 設計
 ・カラー
 ・溝
-
-
-○Randomly & Multi Layer 検証
-・△カラー化
-
-○バリエーション 設計
-・Pipe
- -Radius
-・Object Design
- -Box
- -Frame
 
 
 ○1年の振り替えり (レビュー会)
