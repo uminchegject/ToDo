@@ -4,36 +4,25 @@
 
 
 ■ToDo
-○レビュー会 準備
-・年末最後をテーマ
-・1年のレビュー会の振り替えり
-・CESA ゲーム産業レポート2026
+○Private
+・通販
+ -ゲーム・映像制作パイプライン構築マニュアル 購入
+ -スプレー
 
 
-○Pipeline Study
-※映像 or ゲーム
-※PipeLine & USD Study
-・ゲーム・映像制作パイプライン構築マニュアル
+○Detail 実装方法調査
+※Sample
+・段々
+・カラー
 
-○USD
-・Git Tutorial
-https://openusd.org/release/tut_usd_tutorials.html
-・Git Exmaples
-https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples
-https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281
-・ゲームアセットフローでの活用と、ハマりがちなポイントをバンダイナムコスタジオが解説【CEDEC2024】
-https://gamemakers.jp/article/2025_02_05_82481/
-
-
-○ArlDeco Pattern 実装
-※Multi Layer (Blend)
+●処理
 ・Shape
 ・Detail (Texture)
 ・Pattern
 
 ●Shape 設計
 ・Shape
- -Blend
+ -Blend (MultiLayer)
 ・Pattern
 
 ●Detail 設計
@@ -50,6 +39,27 @@ https://gamemakers.jp/article/2025_02_05_82481/
 ・Object Design
  -Box
  -Frame
+
+
+○1年の振り替えり (レビュー会)
+※CESA ゲーム産業レポート2026
+・トピック
+・業界動向
+・ユーザー動向
+・CESA独自アンケート調査
+ -キャリア
+ -CEDEC
+ -子供の職業意欲
+
+○USD
+・Git Tutorial
+https://openusd.org/release/tut_usd_tutorials.html
+・Git Exmaples
+https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples
+https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281
+・ゲームアセットフローでの活用と、ハマりがちなポイントをバンダイナムコスタジオが解説【CEDEC2024】
+https://gamemakers.jp/article/2025_02_05_82481/
+
 
 
 ■年末年始
