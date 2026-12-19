@@ -1,18 +1,27 @@
-﻿■ToDo
+﻿※国会図書館に行く場合は準備をする
+ -斥候
+ -お気に入り
+
+■ToDo
 ○レビュー会 準備
 ・年末最後をテーマ
 ・1年のレビュー会の振り替えり
-　ーファミ通ゲーム白書 2026
-　ーCESA ゲーム産業レポート2026
+・CESA ゲーム産業レポート2026
 
 
 ○Pipeline Study
 ※映像 or ゲーム
 ※PipeLine & USD Study
-・本
-・USD
-　ーTutorial
-　ーGameMakers[
+・ゲーム・映像制作パイプライン構築マニュアル
+
+○USD
+・Git Tutorial
+https://openusd.org/release/tut_usd_tutorials.html
+・Git Exmaples
+https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples
+https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281
+・ゲームアセットフローでの活用と、ハマりがちなポイントをバンダイナムコスタジオが解説【CEDEC2024】
+https://gamemakers.jp/article/2025_02_05_82481/
 
 
 ○ArlDeco Pattern 実装
@@ -86,7 +95,6 @@
  -公式
 ・日本語ドキュメント
  -reincarnation_tech
- -GameMakers
 ・CEDIL
  -『グランツーリスモ７』開発におけるUSD活用事例(事例)
  -パイプライン開発者が知っておきたいUSDの使い方(Study)
