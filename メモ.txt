@@ -8,37 +8,7 @@
 ・通販
  -ゲーム・映像制作パイプライン構築マニュアル 購入
  -スプレー
-
-
-○Randomly & Multi Layer 検証
-・△カラー化
-
-○バリエーション 設計
-・Pipe
- -Radius
-・Object Design
- -Box
- -Frame
-
-
-○Detail 実装方法調査
-※Sample
-・段々
-・カラー
-
-●処理
-・Shape
-・Detail (Texture)
-・Pattern
-
-●Shape 設計
-・Shape
- -Blend (MultiLayer)
-・Pattern
-
-●Detail 設計
-・カラー
-・溝
+ -フリスク
 
 
 ○1年の振り替えり (レビュー会)
@@ -51,6 +21,7 @@
  -CEDEC
  -子供の職業意欲
 
+
 ○USD
 ・Git Tutorial
 https://openusd.org/release/tut_usd_tutorials.html
@@ -60,6 +31,39 @@ https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281
 ・ゲームアセットフローでの活用と、ハマりがちなポイントをバンダイナムコスタジオが解説【CEDEC2024】
 https://gamemakers.jp/article/2025_02_05_82481/
 
+
+○Detail 実装方法調査
+※Sample
+・段々
+・カラー
+
+●処理
+・Shape
+・Detail
+・Pattern
+
+●Shape 設計
+・Shape
+ -Blend (MultiLayer)
+・Pattern
+
+●Detail 設計
+・カラー
+・溝
+
+
+○Random 検証
+※レイヤー(Unit)
+・Pipe
+ -Radius (ビル)
+・Object Design
+ -Box
+ -Frame
+
+●Random 設計
+・レイヤー
+　ーBuidling
+　ーObject
 
 
 ■年末年始
