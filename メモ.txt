@@ -9,8 +9,6 @@
 ※夜カフェ + 帰宅時必ず翌日の計画をする
  -日曜日
 
-
-■ToDo
 ●年末年始
 ・Private
  -ジョジョ
@@ -28,18 +26,11 @@
  -City化
 
 
-○Random 検証
-・Pipe
- -Radius (ビル)
-・Object Design
- -Box
- -Frame
 
-●Random 設計
-・レイヤー
- -Buidling
- -Object
-
+■Public
+○Public
+・ドキュメント化
+・拡張調査
 
 ○1年の振り替えり (レビュー会)
 ※CESA ゲーム産業レポート2026
@@ -51,36 +42,7 @@
  -CEDEC
  -子供の職業意欲
 
-
-○USD
-・Git Tutorial
-https://openusd.org/release/tut_usd_tutorials.html
-・Git Exmaples
-https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples
-https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281
-・ゲームアセットフローでの活用と、ハマりがちなポイントをバンダイナムコスタジオが解説【CEDEC2024】
-https://gamemakers.jp/article/2025_02_05_82481/
-
-
-○Detail 実装方法調査
-※Sample
-・段々
-・カラー
-
-●処理
-・Shape
-・Detail
-・Pattern
-
-●Shape 設計
-・Shape
- -Blend (MultiLayer)
-・Pattern
-
-●Detail 設計
-・カラー
-・溝
-
+○袋詰め
 
 
 ■Study
@@ -94,9 +56,16 @@ https://gamemakers.jp/article/2025_02_05_82481/
 
 ○Pipeline Study
 ※映像 or ゲーム
-※PipeLine & USD Study
-・USD Tutorial
 ・本
+
+○USD
+・Git Tutorial
+https://openusd.org/release/tut_usd_tutorials.html
+・Git Exmaples
+https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples
+https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281
+・ゲームアセットフローでの活用と、ハマりがちなポイントをバンダイナムコスタジオが解説【CEDEC2024】
+https://gamemakers.jp/article/2025_02_05_82481/
 
 ●PipeLine資料
 ・CEDIL
@@ -136,19 +105,19 @@ https://gamemakers.jp/article/2025_02_05_82481/
 ・Terrain 整理
 ・Building Generator
 
-○Solaris Study
-・※Detail (Copernicus & Texture)
-・Houdini20.5新機能　「CopernicsのSDF Shapeを使用したパターン作成」
+○Detail 実装方法調査
+※Sample
+・段々
+・カラー
 
-○ArlDeco Pattern 実装
-※Multi Layer (Blend)
+●処理
 ・Shape
-・Detail (Texture)
+・Detail
 ・Pattern
 
 ●Shape 設計
 ・Shape
- -Blend
+ -Blend (MultiLayer)
 ・Pattern
 
 ●Detail 設計
@@ -156,15 +125,7 @@ https://gamemakers.jp/article/2025_02_05_82481/
 ・溝
 
 
-△Terrain 整理
-・Terrain
- -断崖
-・Mask + Scatter
- -Building
- -△岩
-
-
-△Building Generator
+○Building Generator
 ※Topsデザイン
 ・Design 設計
  -Volume Design
@@ -186,19 +147,29 @@ https://gamemakers.jp/article/2025_02_05_82481/
 ・Marvel’s Spider-Man,  meet Houdini(https://www.youtube.com/watch?v=D0ERCi9mMZg)
 
 
+△Terrain 整理
+・Terrain
+ -断崖
+・Mask + Scatter
+ -Building
+ -△岩
+
+
 
 ■Pompidue
-・Pattern複雑化　検証
+・Pattern複雑化 検証
 
-○Randomly & Multi Layer 検証 準備
-・△カラー化
-
-○バリエーション 設計
+○Random 検証
 ・Pipe
- -Radius
+ -Radius (ビル)
 ・Object Design
  -Box
  -Frame
+
+●Random 設計
+・レイヤー
+ -Buidling
+ -Object
 
 ●Design
 ※Modular Modeling
@@ -213,30 +184,6 @@ https://gamemakers.jp/article/2025_02_05_82481/
 ・サイズ
 ・カラー
 
-●Pompidue Pattern
-・Box Pattern
- ーSize
- ーColor
-・Pipe Pattern
- ーSize
- ーColor
- ーIn Out
-
 ●資料
 ・Night City
 ・イノセンス
-
-
-
-■Public
-○Public
-・ドキュメント化
-・拡張調査
-
-○レビュー会 準備
-・年末最後をテーマ
-・1年のレビュー会の振り替えり
-　ーファミ通ゲーム白書 2026
-　ーCESA ゲーム産業レポート2026
-
-○袋詰め
