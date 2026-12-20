@@ -6,16 +6,11 @@
  -繰り返すコンテンツを探す
  -本、ゲーム、動画
 
+※夜カフェ + 帰宅時必ず翌日の計画をする
+ -日曜日
+
 
 ■ToDo
-○Private
-・ゲームアンインストール
-・通販
- -ゲーム・映像制作パイプライン構築マニュアル 購入
- -スプレー
- -フリスク
-
-
 ●年末年始
 ・Private
  -ジョジョ
@@ -32,6 +27,18 @@
 ・Pompidou Pattern 検証
  -City化
 
+
+○Random 検証
+・Pipe
+ -Radius (ビル)
+・Object Design
+ -Box
+ -Frame
+
+●Random 設計
+・レイヤー
+ -Buidling
+ -Object
 
 
 ○1年の振り替えり (レビュー会)
