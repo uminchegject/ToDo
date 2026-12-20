@@ -59,6 +59,7 @@
 ・本
 
 ○USD
+・※Public
 ・Git Tutorial
 https://openusd.org/release/tut_usd_tutorials.html
 ・Git Exmaples
@@ -105,7 +106,7 @@ https://gamemakers.jp/article/2025_02_05_82481/
 ・Terrain 整理
 ・Building Generator
 
-○Detail 実装方法調査
+○Detail 実装方法調査 (Solaris)
 ※Sample
 ・段々
 ・カラー
