@@ -25,6 +25,7 @@
  -Detail Design (Copernicus)
 ・Pompidou Pattern 検証
  -City化
+ -MaterialX (Detail)
 
 
 
@@ -62,13 +63,11 @@
 
 ○USD
 ・※Public
-・Git Tutorial
-https://openusd.org/release/tut_usd_tutorials.html
-・Git Exmaples
-https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples
-https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281
+・Git Tutorial (https://openusd.org/release/tut_usd_tutorials.html)
+・Git Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
+ -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
 ・ゲームアセットフローでの活用と、ハマりがちなポイントをバンダイナムコスタジオが解説【CEDEC2024】
-https://gamemakers.jp/article/2025_02_05_82481/
+ -https://gamemakers.jp/article/2025_02_05_82481/
 
 ●PipeLine資料
 ・CEDIL
