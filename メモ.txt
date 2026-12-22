@@ -1,12 +1,6 @@
-﻿■ToDo
-○Public
-・タスク整理
-・Study項目整理
-
-
-■Public
-○Public
-
+﻿■Public
+○Main
+・各PSファイルの実装 & 挙動検証
 
 
 ■Study
@@ -90,6 +84,7 @@
 
 ○Building Generator
 ※Topsデザイン
+・※ランダム設計
 ・Design 設計
  -Volume Design
  -Detail Design (Copernicus)
