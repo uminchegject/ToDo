@@ -1,6 +1,30 @@
-﻿■Public
+﻿■年末年始
+○PipeLine
+・本
+
+○Open_USD (※Shape + Material)
+・Tutorial
+
+○Rapture City
+・Volume Design
+・Detail Design (Copernicus)
+
+○Pompidou Pattern 検証
+・City化
+・MaterialX (Detail)
+
+○Private
+・ジョジョ
+・ポイントカード
+・PC整理 & 掃除
+・switch online
+
+
+
+■Public
 ○Main
 ・各PSファイルの実装 & 挙動検証
+
 
 
 ■Study
@@ -21,8 +45,6 @@
 ・Git Tutorial (https://openusd.org/release/tut_usd_tutorials.html)
 ・Git Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
  -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
-・ゲームアセットフローでの活用と、ハマりがちなポイントをバンダイナムコスタジオが解説【CEDEC2024】
- -https://gamemakers.jp/article/2025_02_05_82481/
 
 ●PipeLine資料
 ・CEDIL
@@ -59,8 +81,8 @@
 ■Rapture City
 ・ArlDeco Pattern 検証
  -Copernicus
-・Terrain 整理
 ・Building Generator
+・Terrain 整理
 
 ○Detail 実装方法調査 (Solaris)
 ※Sample
