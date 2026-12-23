@@ -1,4 +1,8 @@
 ﻿■ToDo
+○USD Document
+・Pixar (https://openusd.org/release/)
+・Nvidia (https://docs.nvidia.com/learn-openusd/latest/index.html#)
+
 ○Rapture City
 ・Volume Design
 ・Detail Design (Copernicus)
