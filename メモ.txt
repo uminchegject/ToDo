@@ -1,8 +1,4 @@
 ﻿■ToDo
-○USD Document
-・Pixar (https://openusd.org/release/)
-・Nvidia (https://docs.nvidia.com/learn-openusd/latest/index.html#)
-
 ○Rapture City
 ・Volume Design
 ・Detail Design (Copernicus)
@@ -20,6 +16,12 @@
 ※コーディングAI 検証 
 ・初めてのCodex
 ・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
+
+○USD Document
+・Pixar (https://openusd.org/release/)
+ -Tutorial
+・Nvidia (https://docs.nvidia.com/learn-openusd/latest/index.html#)
+ -Table of Contents
 
 
 ■年末年始
