@@ -1,9 +1,12 @@
 ﻿■年末年始
+※年明け準備
 ○PipeLine
 ・本
 
 ○Open_USD (※Shape + Material)
+・Codex SetUp
 ・Tutorial
+・Examples (Codex 調査)
 
 ○Rapture City
 ・Volume Design
@@ -32,13 +35,12 @@
 ・パイプライン Study
 ・USD Study
 
-○UV周り操作 Study
-・Maya スターターブック (BaseStudy)
+○Codex Study
+※コーディングAI 検証 
+・初めてのCodex
+・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
+・△Cloude Code
 
-
-○Pipeline Study
-※映像 or ゲーム
-・本
 
 ○USD
 ・※Public
@@ -69,13 +71,9 @@
  -FBX
 
 
-△Codex Study
-※コーディングAI 検証 
-※File Format Plugin 実装準備
-・初めてのCodex
-・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
-・△Cloude Code
-
+△Pipeline Study
+※映像 or ゲーム
+・本
 
 
 ■Rapture City
