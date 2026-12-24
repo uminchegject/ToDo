@@ -1,27 +1,31 @@
 ﻿■ToDo
-○Rapture City
-・Volume Design
-・Detail Design (Copernicus)
-
-○Pompidou Pattern 検証
-・City化
-・MaterialX (Detail)
-
-
-■準備
-○Public Study
-・git worktree
-
-○Codex Study
-※コーディングAI 検証 
-・初めてのCodex
-・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
-
-○USD Document
+○USD Study 準備
+※ポートフォリオ
 ・Pixar (https://openusd.org/release/)
  -Tutorial
 ・Nvidia (https://docs.nvidia.com/learn-openusd/latest/index.html#)
  -Table of Contents
+
+
+■Design
+○Rapture City
+・Copernicus Study
+ -Detail
+・Procedural Design
+ -Volume
+
+○Pompidou Pattern 検証
+・MaterialX Study
+ -Detail
+・Procedural Design
+ -Randomly 検証
+
+
+■準備
+○Codex Study
+※コーディングAI 検証 
+・初めてのCodex
+・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
 
 
 ■年末年始
