@@ -1,6 +1,7 @@
 ﻿■ToDo
 ○Nvidia Omniverse 確認
 ※USD活用
+・HomePage (https://www.nvidia.com/ja-jp/omniverse)
 ・Omniverse USD (https://docs.omniverse.nvidia.com/usd/latest/)
 
 ○Design ToDo 整理
