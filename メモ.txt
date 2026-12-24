@@ -1,9 +1,8 @@
 ﻿■ToDo
-○Main
-・PS 挙動検証
+○Nvidia Omniverse 確認
+※USD活用
 
-○Design Hip 確認
-※ToDo 整理
+○Design ToDo 整理
 ・Rapture
 ・Pompidue Pattern
 
@@ -15,8 +14,9 @@
 ※基礎 Study
 ※アイデア 斥候
 ・ゲーム・映像制作パイプライン構築マニュアル
+・NVIDIA Omniverse
 
-○Open_USD (※Shape + Material)
+○Open_USD
 ※制作準備 (PF)
 ・Document
 ・Samples
@@ -44,10 +44,58 @@
 
 
 
+■Study
+・パイプライン Study
+・USD Study
+
+
+○Pipeline Study
+※映像 or ゲーム
+・ゲーム・映像制作パイプライン構築マニュアル
+
+●PipeLine資料
+・CEDIL
+ -アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
+ -FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
+ -アーティストに優しいマテリアル構築パイプライン
+
+
+○NVidia (https://github.com/orgs/NVIDIA-Omniverse/repositories)
+・LearnOpenUSD (https://github.com/NVIDIA-Omniverse/LearnOpenUSD)
+
+○Pixar
+・Tutorial (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/tutorials)
+・Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
+ -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
+
+●OpenUSD資料
+・Tutorial
+・Sample
+・Detail
+ -Public
+ -reincarnation_tech (https://fereria.github.io/reincarnation_tech/)
+ -Guidelines for Structuring USD Assets (https://github.com/usd-wg/assets/blob/main/docs/asset-structure-guidelines.md)
+・Solaris
+・CEDIL
+ -『グランツーリスモ７』開発におけるUSD活用事例(事例)
+ -パイプライン開発者が知っておきたいUSDの使い方(Study)
+・FileFormatPlugin
+ -MaterialX
+ -FBX
+
+
+△Codex Study
+※コーディングAI 検証 
+・初めてのCodex
+・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
+
+
+
 ■Rapture City
 ・ArlDeco Pattern 検証
  -Copernicus
-・Building Generator
+・Building Generator 
+ -Procedural Modeling
 ・Terrain 整理
 
 ○Detail 実装方法調査 (Solaris)
@@ -139,51 +187,3 @@
 ●資料
 ・Night City
 ・イノセンス
-
-
-
-■Study
-・Base Study
-・パイプライン Study
-・USD Study
-
-
-○NVidia (https://github.com/orgs/NVIDIA-Omniverse/repositories)
-・LearnOpenUSD (https://github.com/NVIDIA-Omniverse/LearnOpenUSD)
-
-○Pixar
-・Tutorial (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/tutorials)
-・Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
- -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
-
-●OpenUSD資料
-・Tutorial
-・Sample
-・Detail
- -Public
- -reincarnation_tech (https://fereria.github.io/reincarnation_tech/)
- -Guidelines for Structuring USD Assets (https://github.com/usd-wg/assets/blob/main/docs/asset-structure-guidelines.md)
-・Solaris
-・CEDIL
- -『グランツーリスモ７』開発におけるUSD活用事例(事例)
- -パイプライン開発者が知っておきたいUSDの使い方(Study)
-・FileFormatPlugin
- -MaterialX
- -FBX
-
-
-○Pipeline Study
-※映像 or ゲーム
-・ゲーム・映像制作パイプライン構築マニュアル
-
-●PipeLine資料
-・CEDIL
- -アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
- -FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
- -アーティストに優しいマテリアル構築パイプライン
-
-
-△Codex Study
-※コーディングAI 検証 
-・初めてのCodex
-・OpenAI Codex：3つの実用例でわかるステップバイテップガイド

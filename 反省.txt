@@ -52,17 +52,20 @@
 
 
 ■CityGenerator
-※Layer構造 Design
 ※City Projectは明確なモチーフを用意する
 ※Theme
  -※Detail
  -再現(真似)メイン
-※City + Pattern
 ※スケール感とベースデザインはそのまま反映する
 ※低層と高層の設計を明確に別にする
 ※配置に重きをおく
  -シンプルモデリング + Color
 ※SideFX UnrealTutorial (https://www.sidefx.com/learn-main-menu/production-projects)
+
+●設計
+・Pattern
+・Layer
+・Randomly
 
 ●Type
 ・ProceduralModeling
