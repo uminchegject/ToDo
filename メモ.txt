@@ -43,53 +43,6 @@
 ・PC整理 & 掃除
 
 
-■Study
-・Base Study
-・パイプライン Study
-・USD Study
-
-
-○NVidia (https://github.com/orgs/NVIDIA-Omniverse/repositories)
-・LearnOpenUSD (https://github.com/NVIDIA-Omniverse/LearnOpenUSD)
-
-○Pixar
-・Tutorial (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/tutorials)
-・Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
- -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
-
-●OpenUSD資料
-・Tutorial
-・Sample
-・Detail
- -Public
- -reincarnation_tech (https://fereria.github.io/reincarnation_tech/)
- -Guidelines for Structuring USD Assets (https://github.com/usd-wg/assets/blob/main/docs/asset-structure-guidelines.md)
-・Solaris
-・CEDIL
- -『グランツーリスモ７』開発におけるUSD活用事例(事例)
- -パイプライン開発者が知っておきたいUSDの使い方(Study)
-・FileFormatPlugin
- -MaterialX
- -FBX
-
-
-○Pipeline Study
-※映像 or ゲーム
-・ゲーム・映像制作パイプライン構築マニュアル
-
-●PipeLine資料
-・CEDIL
- -アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
- -FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
- -アーティストに優しいマテリアル構築パイプライン
-
-
-△Codex Study
-※コーディングAI 検証 
-・初めてのCodex
-・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
-
-
 
 ■Rapture City
 ・ArlDeco Pattern 検証
@@ -152,6 +105,12 @@
 ■Pompidue
 ・Pattern複雑化 検証
 
+
+○materialX 検証
+・UV
+・マテリアル
+
+
 ○Random 検証
 ・Pipe
  -Radius (ビル)
@@ -180,3 +139,51 @@
 ●資料
 ・Night City
 ・イノセンス
+
+
+
+■Study
+・Base Study
+・パイプライン Study
+・USD Study
+
+
+○NVidia (https://github.com/orgs/NVIDIA-Omniverse/repositories)
+・LearnOpenUSD (https://github.com/NVIDIA-Omniverse/LearnOpenUSD)
+
+○Pixar
+・Tutorial (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/tutorials)
+・Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
+ -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
+
+●OpenUSD資料
+・Tutorial
+・Sample
+・Detail
+ -Public
+ -reincarnation_tech (https://fereria.github.io/reincarnation_tech/)
+ -Guidelines for Structuring USD Assets (https://github.com/usd-wg/assets/blob/main/docs/asset-structure-guidelines.md)
+・Solaris
+・CEDIL
+ -『グランツーリスモ７』開発におけるUSD活用事例(事例)
+ -パイプライン開発者が知っておきたいUSDの使い方(Study)
+・FileFormatPlugin
+ -MaterialX
+ -FBX
+
+
+○Pipeline Study
+※映像 or ゲーム
+・ゲーム・映像制作パイプライン構築マニュアル
+
+●PipeLine資料
+・CEDIL
+ -アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
+ -FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
+ -アーティストに優しいマテリアル構築パイプライン
+
+
+△Codex Study
+※コーディングAI 検証 
+・初めてのCodex
+・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
