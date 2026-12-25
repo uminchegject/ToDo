@@ -1,34 +1,14 @@
 ﻿■ToDo
-○Rapture Designタスク 整理
-
-
-■年末年始
 ※年明け準備
 
-○PipeLine
-※基礎 Study
-※アイデア 斥候
-・ゲーム・映像制作パイプライン構築マニュアル
+○Rapture Designタスク 整理
 
-○Open_USD
-※制作準備 (PF)
-・Document
-・Samples
+○Private タスク整理
 
-○Rapture City
-・Copernicus Study
- -Detail
-・Procedural Design
- -Volume
 
-○Pompidou Pattern
-・MaterialX Study
- -Detail
-・Procedural Design
- -Randomly 検証
 
-○Private
-・英語 Study
+■Private
+・英語 Study 準備
 ・お金 Study
 ・ジョジョ
 ・ポイントカード
@@ -37,13 +17,17 @@
 
 
 ■Study
-・パイプライン Study
-・USD Study
+※制作準備 (PF)
+・PipeLine
+ -基礎 Study
+・Open_USD
+ -Document
+ -Example
+ -Sample
 
 
-○Pipeline Study
+○ゲーム・映像制作パイプライン構築マニュアル
 ※映像 or ゲーム
-・ゲーム・映像制作パイプライン構築マニュアル
 
 ●PipeLine資料
 ・CEDIL
@@ -62,9 +46,7 @@
  -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
 
 ●OpenUSD資料
-・Tutorial
-・Sample
-・Detail
+・Tutorial & Document & Sample
  -Public
  -reincarnation_tech (https://fereria.github.io/reincarnation_tech/)
  -Guidelines for Structuring USD Assets (https://github.com/usd-wg/assets/blob/main/docs/asset-structure-guidelines.md)
@@ -85,11 +67,13 @@
 
 
 ■Rapture City
-・ArlDeco Pattern 検証
- -Copernicus
-・Building Generator 
- -Procedural Modeling
-・Terrain 整理
+・Detail Design
+ -Copernicus Study
+ -ArlDeco Pattern 検証
+・Procedural Design
+ -Building Generator (Volume Design)
+・△Terrain
+ -整理
 
 
 ○Detail 実装方法調査 (Solaris)
@@ -145,9 +129,11 @@
 
 
 ■Pompidue
-・マテリアル
+・Detail
  -MaterialX
-・Pattern複雑化 検証
+ -Solaris
+・Procedural Design
+ -Pattern複雑化 検証
 
 
 ○materialX 検証
