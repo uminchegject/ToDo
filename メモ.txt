@@ -1,6 +1,4 @@
 ﻿■ToDo
-○Omniverse ドキュメント調査
-
 ○Rapture Designタスク 整理
 
 
@@ -16,8 +14,6 @@
 ※制作準備 (PF)
 ・Document
 ・Samples
-・△Plugin
-　ーCodex 調査
 
 ○Rapture City
 ・Copernicus Study
@@ -62,7 +58,7 @@
 
 ○Pixar
 ・Tutorial (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/tutorials)
-・Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
+・△Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
  -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
 
 ●OpenUSD資料
