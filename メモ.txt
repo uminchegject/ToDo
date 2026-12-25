@@ -1,12 +1,7 @@
 ﻿■ToDo
-○Nvidia Omniverse 確認
-※USD活用
-・HomePage (https://www.nvidia.com/ja-jp/omniverse)
-・Omniverse USD (https://docs.omniverse.nvidia.com/usd/latest/)
+○Omniverse ドキュメント調査
 
-○Design ToDo 整理
-・Rapture
-・Pompidue Pattern
+○Rapture Designタスク 整理
 
 
 ■年末年始
@@ -16,7 +11,6 @@
 ※基礎 Study
 ※アイデア 斥候
 ・ゲーム・映像制作パイプライン構築マニュアル
-・NVIDIA Omniverse
 
 ○Open_USD
 ※制作準備 (PF)
@@ -64,6 +58,7 @@
 
 ○NVidia (https://github.com/orgs/NVIDIA-Omniverse/repositories)
 ・LearnOpenUSD (https://github.com/NVIDIA-Omniverse/LearnOpenUSD)
+・OmniverseUSD (https://docs.omniverse.nvidia.com/usd/latest/index.html)
 
 ○Pixar
 ・Tutorial (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/tutorials)
