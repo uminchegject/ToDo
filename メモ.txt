@@ -1,23 +1,6 @@
-﻿
-■ToDo
+﻿■ToDo
 ※年明け準備
 ※午前 家事 + 午後 Study
-
-○NVidia (https://github.com/orgs/NVIDIA-Omniverse/repositories)
-・LearnOpenUSD (https://github.com/NVIDIA-Omniverse/LearnOpenUSD)
-・OmniverseUSD (https://docs.omniverse.nvidia.com/usd/latest/index.html)
-
-○materialX 検証 準備
-・UV
-・マテリアル
-
-△Solaris 検証準備
-※Sample参照
-・段々
-・カラー
-
-
-○英語 Study 準備
 
 ○Huawei 電話確認
 
@@ -37,7 +20,8 @@
 
 ■Private
 ○Study
-・英語 Study 準備
+・英語 Study
+ -TOEIC Reading
 ・お金 Study
 
 ○PC
@@ -54,7 +38,6 @@
 
 
 ■Study
-※制作準備 (PF)
 ・PipeLine
  -基礎 Study
 ・Open_USD
@@ -100,6 +83,59 @@
 ※コーディングAI 検証 
 ・初めてのCodex
 ・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
+
+
+
+■Pompidue
+・Render (※USD)
+ -Solaris
+ -MaterialX
+・Procedural Design
+ -Pattern複雑化 検証
+
+
+○materialX 検証
+・UV
+・マテリアル
+
+○Solaris
+※Open_USD PF
+・レンダリング
+
+●Sample
+・Solaris Kitchen
+・Solaris 
+
+
+○Random 検証
+・Building
+・Object
+
+●バリエーション
+・Pipe
+ -Radius (ビル)
+・Object Design
+ -Box
+ -Frame
+
+
+●Design
+※Modular Modeling
+・規格デザイン
+・ハイラインデザイン
+
+●コンポーネント
+・Frame
+・Module(Box)
+
+●UNITバリエーション
+・数
+・サイズ
+・カラー
+
+●資料
+・Night City
+・イノセンス
 
 
 
@@ -162,48 +198,3 @@
 ・Mask + Scatter
  -Building
  -△岩
-
-
-
-■Pompidue
-・Detail
- -MaterialX
- -Solaris
-・Procedural Design
- -Pattern複雑化 検証
-
-
-○materialX 検証
-・UV
-・マテリアル
-
-
-○Random 検証
-・Building
-・Object
-
-●バリエーション
-・Pipe
- -Radius (ビル)
-・Object Design
- -Box
- -Frame
-
-
-●Design
-※Modular Modeling
-・規格デザイン
-・ハイラインデザイン
-
-●コンポーネント
-・Frame
-・Module(Box)
-
-●UNITバリエーション
-・数
-・サイズ
-・カラー
-
-●資料
-・Night City
-・イノセンス
