@@ -12,9 +12,10 @@
 ・ゲーム・映像制作パイプライン構築マニュアル
 
 ○Solaris Tutorial 調査
+・Frame Pipe Box マテリアル化
 
 ○Copernicus 検証
-
+・Box To Detail
 
 ●正月コンテンツ
 ・本
