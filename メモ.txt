@@ -1,14 +1,50 @@
-﻿■ToDo
+﻿
+■ToDo
 ※年明け準備
+※午前 家事 + 午後 Study
+
+○NVidia (https://github.com/orgs/NVIDIA-Omniverse/repositories)
+・LearnOpenUSD (https://github.com/NVIDIA-Omniverse/LearnOpenUSD)
+・OmniverseUSD (https://docs.omniverse.nvidia.com/usd/latest/index.html)
+
+○materialX 検証 準備
+・UV
+・マテリアル
+
+△Solaris 検証準備
+※Sample参照
+・段々
+・カラー
+
+
+○英語 Study 準備
+
+○正月本 斥候
+
+○正月ゲーム 斥候
+・Switch Online
+
+○ジョジョ
+
+○Huawei 電話確認
 
 
 
 ■Private
+○Study
 ・英語 Study 準備
 ・お金 Study
+
+○PC
+・Huawei 電話確認
 ・ジョジョ
 ・ポイントカード
+ -サミット
+・東京都ポイント
+
+○家事
 ・PC整理 & 掃除
+・液体廃棄
 
 
 
