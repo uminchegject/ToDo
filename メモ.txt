@@ -1,6 +1,20 @@
 ﻿■ToDo
 ※年明け準備
-※午前 家事 + 午後 Study
+※午前 Private + 午後 Study
+
+○Private
+・液体廃棄
+・書類整理
+
+○Study
+・TOEIC Reading
+・お金の教科書
+・ゲーム・映像制作パイプライン構築マニュアル
+
+○Solaris Tutorial 調査
+
+○Copernicus 検証
+
 
 ●正月コンテンツ
 ・本
@@ -14,6 +28,7 @@
 ・映像
  -Hellsing
  -ピーキーパー
+
 
 
 ■Private
@@ -146,7 +161,7 @@
  -整理
 
 
-○Detail 実装方法調査 (Solaris)
+○Detail 実装方法調査 (Copernicus)
 ※Sample参照
 ・段々
 ・カラー
