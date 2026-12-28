@@ -13,6 +13,7 @@
 ・ゲーム・映像制作パイプライン構築マニュアル
 
 ○Solaris Tutorial 調査
+※Solaris Market 参照
 ・Frame Pipe Box マテリアル化
 
 ○Copernicus 検証
@@ -20,8 +21,6 @@
 
 ●正月コンテンツ
 ・本
- -雑文集
- -精神科
 ・漫画
  -ジョジョ
  -ピンポン
@@ -29,7 +28,6 @@
  -Switch Online
 ・映像
  -Hellsing
- -ピーキーパー
 
 
 
