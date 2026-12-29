@@ -1,36 +1,42 @@
 ﻿■ToDo
 ※年明け準備
-※午前 Private + 午後 Study
- -※カフェで準備
+※カフェで準備
 
 ○Private
-・液体廃棄
-・書類整理
 
 ○Study
 ・TOEIC Reading
 ・お金の教科書
 ・ゲーム・映像制作パイプライン構築マニュアル
 
+
 ○Solaris Tutorial 調査
 ※Frame Pipe Box マテリアル化
 ・SOLARIS ESSENTIALS
 ・Solaris Market
 
-○Copernicus 検証
-※Box To Detail
-・
 
-●正月コンテンツ
-・本
-・漫画
- -ジョジョ
- -ピンポン
-・ゲーム
- -Switch Online
-・映像
- -Hellsing
+○Detail 実装方法調査 (Copernicus)
+※Sample参照
+・段々
+・カラー
 
+○Pattern 設計
+※アールデコ参照
+
+●処理
+・Shape
+・Detail
+・Pattern
+
+●Shape 設計
+・Shape
+ -Blend (MultiLayer)
+・Pattern
+
+●Detail 設計
+・カラー
+・溝
 
 
 ■Private
