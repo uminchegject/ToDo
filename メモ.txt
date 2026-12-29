@@ -13,11 +13,13 @@
 ・ゲーム・映像制作パイプライン構築マニュアル
 
 ○Solaris Tutorial 調査
-※Solaris Market 参照
-・Frame Pipe Box マテリアル化
+※Frame Pipe Box マテリアル化
+・SOLARIS ESSENTIALS
+・Solaris Market
 
 ○Copernicus 検証
-・Box To Detail
+※Box To Detail
+・
 
 ●正月コンテンツ
 ・本
