@@ -76,21 +76,19 @@
 
 ○Building Generator
 ※Topsデザイン
-・※ランダム設計
+・ランダム設計
 ・Design 設計
  -Volume Design
  -Detail Design (Copernicus)
-・バリエーション 検証
- -固定パラメーターを複数用意
 
 ●バリエーション
 ・Base Volume
- -Pattern Num
- -Pattern Size
-・Detail
+ -Volume Type
+・UV
  -Vertical or Horizontal
- -Pattern Size
-・色
+ -Size
+・Detail (Copernicus Type)
+ -Color
 
 ●資料
 ・Houdiniで街のある景観をつくる！(https://qiita.com/okada_takuya/items/ac2e07d5892b418c4cfa)
