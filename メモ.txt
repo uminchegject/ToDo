@@ -1,4 +1,32 @@
-﻿■Private
+﻿■ToDo
+※年明け準備
+※カフェで準備
+
+○Private
+・掃除
+
+○Study
+・お金の教科書
+・ゲーム・映像制作パイプライン構築マニュアル
+・英語 Study 準備
+ -TOEIC Reading
+ -BookOff
+
+●正月コンテンツ
+・本
+・漫画
+ -ピンポン
+ -ナウシカ
+ -まどマギ
+・ゲーム
+ -DoomKeeper キャンペーン
+・映像
+ -Hellsing
+ -劇場版ルパン
+
+
+
+■Private
 ○Study
 ・英語 Study
  -TOEIC Reading
@@ -79,11 +107,11 @@
 
 
 ■Pompidue
-・Render (※USD)
- -Solaris
- -MaterialX
 ・Procedural Design
  -Pattern複雑化 検証
+・△Render (※USD)
+ -Solaris
+ -MaterialX
 
 
 ○Random 検証
