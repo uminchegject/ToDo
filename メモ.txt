@@ -1,45 +1,4 @@
-﻿■ToDo
-※年明け準備
-※カフェで準備
-
-○Private
-
-○Study
-・TOEIC Reading
-・お金の教科書
-・ゲーム・映像制作パイプライン構築マニュアル
-
-
-○Solaris Tutorial 調査
-※Frame Pipe Box マテリアル化
-・SOLARIS ESSENTIALS
-・Solaris Market
-
-
-○Detail 実装方法調査 (Copernicus)
-※Sample参照
-・段々
-・カラー
-
-○Pattern 設計
-※アールデコ参照
-
-●処理
-・Shape
-・Detail
-・Pattern
-
-●Shape 設計
-・Shape
- -Blend (MultiLayer)
-・Pattern
-
-●Detail 設計
-・カラー
-・溝
-
-
-■Private
+﻿■Private
 ○Study
 ・英語 Study
  -TOEIC Reading
@@ -54,108 +13,6 @@
 ○家事
 ・PC整理 & 掃除
 ・液体廃棄
-
-
-
-■Study
-・PipeLine
- -基礎 Study
-・Open_USD
- -Document
- -Example
- -Sample
-
-
-○ゲーム・映像制作パイプライン構築マニュアル
-※映像 or ゲーム
-
-●PipeLine資料
-・CEDIL
- -アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
- -FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
- -アーティストに優しいマテリアル構築パイプライン
-
-
-○NVidia (https://github.com/orgs/NVIDIA-Omniverse/repositories)
-・LearnOpenUSD (https://github.com/NVIDIA-Omniverse/LearnOpenUSD)
-・OmniverseUSD (https://docs.omniverse.nvidia.com/usd/latest/index.html)
-
-○Pixar
-・Tutorial (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/tutorials)
-・△Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
- -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
-
-●OpenUSD資料
-・Tutorial & Document & Sample
- -Public
- -reincarnation_tech (https://fereria.github.io/reincarnation_tech/)
- -Guidelines for Structuring USD Assets (https://github.com/usd-wg/assets/blob/main/docs/asset-structure-guidelines.md)
-・Solaris
-・CEDIL
- -『グランツーリスモ７』開発におけるUSD活用事例(事例)
- -パイプライン開発者が知っておきたいUSDの使い方(Study)
-・FileFormatPlugin
- -MaterialX
- -FBX
-
-
-△Codex Study
-※コーディングAI 検証 
-・初めてのCodex
-・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
-
-
-
-■Pompidue
-・Render (※USD)
- -Solaris
- -MaterialX
-・Procedural Design
- -Pattern複雑化 検証
-
-
-○materialX 検証
-・UV
-・マテリアル
-
-○Solaris
-※Open_USD PF
-・レンダリング
-
-●Sample
-・Solaris Kitchen
-・Solaris 
-
-
-○Random 検証
-・Building
-・Object
-
-●バリエーション
-・Pipe
- -Radius (ビル)
-・Object Design
- -Box
- -Frame
-
-
-●Design
-※Modular Modeling
-・規格デザイン
-・ハイラインデザイン
-
-●コンポーネント
-・Frame
-・Module(Box)
-
-●UNITバリエーション
-・数
-・サイズ
-・カラー
-
-●資料
-・Night City
-・イノセンス
 
 
 
@@ -218,3 +75,106 @@
 ・Mask + Scatter
  -Building
  -△岩
+
+
+
+■Pompidue
+・Render (※USD)
+ -Solaris
+ -MaterialX
+・Procedural Design
+ -Pattern複雑化 検証
+
+
+○Random 検証
+・Building
+・Object
+
+●バリエーション
+・Pipe
+ -Radius (ビル)
+・Object Design
+ -Box
+ -Frame
+
+
+●Design
+※Modular Modeling
+・規格デザイン
+・ハイラインデザイン
+
+●コンポーネント
+・Frame
+・Module(Box)
+
+●UNITバリエーション
+・数
+・サイズ
+・カラー
+
+●資料
+・Night City
+・イノセンス
+
+
+△Solaris Tutorial
+※Open_USD PF
+
+△materialX 検証
+※Frame Pipe Box マテリアル化
+・UV
+・マテリアル
+
+●資料
+・SOLARIS ESSENTIALS
+・Solaris Market
+・Solaris Kitchen
+
+
+
+■Study
+・PipeLine
+ -基礎 Study
+・Open_USD
+ -Document
+ -Example
+ -Sample
+
+
+○ゲーム・映像制作パイプライン構築マニュアル
+※映像 or ゲーム
+
+●PipeLine資料
+・CEDIL
+ -アセットパイプラインを構築する上で重要なこと～映像業界⇔ゲーム業界双方の視点から見た本質的なパイプライン
+ -FINAL FANTASY XVI：カットシーン制作のためのツールパイプライン
+ -アーティストに優しいマテリアル構築パイプライン
+
+
+○NVidia (https://github.com/orgs/NVIDIA-Omniverse/repositories)
+・LearnOpenUSD (https://github.com/NVIDIA-Omniverse/LearnOpenUSD)
+・OmniverseUSD (https://docs.omniverse.nvidia.com/usd/latest/index.html)
+
+○Pixar
+・Tutorial (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/tutorials)
+・△Exmaples (https://github.com/PixarAnimationStudios/OpenUSD/tree/dev/extras/usd/examples)
+ -GPT (https://chatgpt.com/s/t_6b25d2a9af648191b8b1d53dd8ba9281)
+
+●OpenUSD資料
+・Tutorial & Document & Sample
+ -Public
+ -reincarnation_tech (https://fereria.github.io/reincarnation_tech/)
+ -Guidelines for Structuring USD Assets (https://github.com/usd-wg/assets/blob/main/docs/asset-structure-guidelines.md)
+・Solaris
+・CEDIL
+ -『グランツーリスモ７』開発におけるUSD活用事例(事例)
+ -パイプライン開発者が知っておきたいUSDの使い方(Study)
+・FileFormatPlugin
+ -MaterialX
+ -FBX
+
+
+△Codex Study
+※コーディングAI 検証 
+・初めてのCodex
+・OpenAI Codex：3つの実用例でわかるステップバイテップガイド
