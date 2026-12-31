@@ -4,6 +4,7 @@
 
 ○Private
 ・掃除
+・旅行調査 (72時間)
 
 ○Study
 ・お金の教科書
@@ -11,6 +12,24 @@
 ・英語 Study 準備
  -TOEIC Reading
  -BookOff
+
+
+○Rapture
+・カラーDetail 検証
+ -Building 検証
+
+
+○Pompidue
+・Building 多様化 検証
+ -Building Randomly
+
+●バリエーション
+・Pipe
+ -Radius (ビル)
+・Object Design
+ -Box
+ -Frame
+
 
 ●正月コンテンツ
 ・本
@@ -21,6 +40,7 @@
 ・ゲーム
  -DoomKeeper キャンペーン
 ・映像
+ -72時間
  -Hellsing
  -劇場版ルパン
 
@@ -56,8 +76,8 @@
 
 ○Detail 実装方法調査 (Copernicus)
 ※Sample参照
-・段々
 ・カラー
+・△段々
 
 ●処理
 ・Shape
@@ -111,6 +131,9 @@
  -Solaris
  -MaterialX
 
+
+○City 検証
+※多様化
 
 ○Random 検証
 ・Building
