@@ -23,12 +23,13 @@
 
 
 ○Rapture
-・カラーDetail 検証
- -Building 検証
+・uv 調査
+・Pattern (Copernicus) 検証
+・Building 検証
 
 
 ○Pompidue
-・Building 多様化 検証
+・Building 多様化 設計
  -Building Randomly
 
 ●バリエーション
@@ -81,6 +82,7 @@
 ・△Terrain
  -整理
 
+○uv調査 & 検証
 
 ○Detail 実装方法調査 (Copernicus)
 ※Sample参照
