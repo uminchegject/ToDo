@@ -3,6 +3,7 @@
 ※カフェで準備
 
 ○Private
+・靴磨き
 ・旅行調査
  -予算設定
  -レンタカー
@@ -10,8 +11,8 @@
 ・ポイントカード
  -サミット
  -たい焼き
-・東京ポイント
 ・ギフト
+・東京ポイント
 
 
 ○Study
@@ -22,13 +23,13 @@
  -BookOff
 
 
-○Rapture
+○ArlDecoPattern 検証準備
 ・uv 調査
 ・Pattern (Copernicus) 検証
 ・Building 検証
 
 
-○Pompidue
+○Pompidue Pattern 設計 & 検証
 ・Building 多様化 設計
  -Building Randomly
 
@@ -47,7 +48,7 @@
  -ナウシカ
  -まどマギ
 ・ゲーム
- -DoomKeeper キャンペーン
+ -ギャラクシー2
 ・映像
  -72時間
  -Hellsing
@@ -75,8 +76,8 @@
 
 ■Rapture City
 ・Detail Design
- -Copernicus Study
- -ArlDeco Pattern 検証
+ -UV & Copernicus Study
+ -ArlDeco Pattern 検証 (Building 検証)
 ・Procedural Design
  -Building Generator (Volume Design)
 ・△Terrain
@@ -85,7 +86,6 @@
 ○uv調査 & 検証
 
 ○Detail 実装方法調査 (Copernicus)
-※Sample参照
 ・カラー
 ・△段々
 
