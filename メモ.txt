@@ -3,32 +3,25 @@
 ※カフェで準備
 
 ○Private
+・窓整理
+・ゲーム準備
 ・靴磨き
-・旅行調査
- -予算設定
- -レンタカー
- -市場
-・ギフト
-・東京ポイント
-
+・ダーツパーツ
+・日曜日反省
+・東京アプリ
 
 ○Study
 ・お金の教科書
 ・ゲーム・映像制作パイプライン構築マニュアル
-・英語 Study 準備
+
+○BookOff & 本屋
+・英語 Study 
  -TOEIC Reading
- -BookOff
+・お金
+・生活
 
 
-○ArlDecoPattern 検証準備
-・uv 調査
-・Pattern (Copernicus) 検証
-・Building 検証
-
-
-○Pompidue Pattern 設計 & 検証
-・Building 多様化 設計
- -Building Randomly
+○Pompidue Pattern 多様化 検証
 
 ●バリエーション
 ・Pipe
@@ -61,8 +54,6 @@
 
 ○PC
 ・Huawei 電話確認
-・ポイントカード
- -サミット
 ・東京都ポイント
 
 ○家事
