@@ -1,35 +1,18 @@
 ﻿■ToDo
 ※年明け準備
-※カフェで準備
 
 ○Private
 ・窓整理
-・ゲーム準備
 ・靴磨き
 ・ダーツパーツ
 ・日曜日反省
 ・東京アプリ
 
-○Study
-・お金の教科書
-・ゲーム・映像制作パイプライン構築マニュアル
-
 ○BookOff & 本屋
-・英語 Study 
+・英語 Study
  -TOEIC Reading
 ・お金
 ・生活
-
-
-○Pompidue Pattern 多様化 検証
-
-●バリエーション
-・Pipe
- -Radius (ビル)
-・Object Design
- -Box
- -Frame
-
 
 ●正月コンテンツ
 ・本
@@ -130,12 +113,10 @@
  -MaterialX
 
 
-○City 検証
-※多様化
-
-○Random 検証
-・Building
-・Object
+○Pompidue Pattern 多様化 検証
+※City ベース
+・ユニットサイズ多様化
+・△Objectバリエーション多様化
 
 ●バリエーション
 ・Pipe
